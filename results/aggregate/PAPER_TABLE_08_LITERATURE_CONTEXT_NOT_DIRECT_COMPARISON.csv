@@ -1,0 +1,5 @@
+paper,year,official_macro_f1,evaluation,url,same_protocol
+Gorrell et al. SemEval-2019 RumourEval task,2019,,Official task test,https://aclanthology.org/S19-2147/,False
+Fajcik et al. BUT-FIT,2019,0.6167,Official RumourEval 2019 held-out test,https://aclanthology.org/S19-2192/,False
+Li and Scarton Target-Argument Study,2024,,Published study; scores not same-protocol,https://aclanthology.org/2024.lrec-main.253/,False
+Scarton et al. Measuring What Counts,2020,,Metric study; not a like-for-like model,https://aclanthology.org/2020.aacl-main.92/,False

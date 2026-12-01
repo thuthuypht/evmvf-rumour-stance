@@ -1,0 +1,7 @@
+-r requirements.txt
+# For experimental model training; pin versions for a finalized release
+transformers>=4.45,<5
+sentencepiece>=0.2
+safetensors>=0.4
+accelerate>=0.28
+# Install torch using a version compatible with the local CUDA runtime.

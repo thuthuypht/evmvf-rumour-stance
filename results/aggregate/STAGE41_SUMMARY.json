@@ -1,0 +1,47 @@
+{
+  "status": "ACTUAL_CPU_COMPLETED",
+  "total_posts": 6636,
+  "events": 49,
+  "seeds": [
+    42,
+    123
+  ],
+  "folds": 3,
+  "analysis": "RETROSPECTIVE_EXPLORATORY_NOT_INDEPENDENT_CONFIRMED",
+  "stage41": {
+    "model": "S41_VALIDATED_MIX",
+    "macro_f1": 0.5244628691136729,
+    "deny_f1": 0.21266233766233766,
+    "support_f1": 0.5500608158399545,
+    "query_f1": 0.5354448321631702,
+    "comment_f1": 0.7996834907892294,
+    "weighted_f2": 0.43005750137800375,
+    "event_balanced_macro_f1": 0.49629530990300186,
+    "accuracy": 0.6900994575045207,
+    "deny_precision": 0.18264728787637108,
+    "deny_recall": 0.2597826086956522,
+    "brier": 0.49048521653622557,
+    "nll": 0.9077816792228282,
+    "ece_10bins": 0.14659334056839785
+  },
+  "stage38_locked": {
+    "model": "STAGE38_EVCM",
+    "macro_f1": 0.523636157051373,
+    "deny_f1": 0.2063192693040275,
+    "support_f1": 0.5510485268322536,
+    "query_f1": 0.5386606986133053,
+    "comment_f1": 0.7985161334559054,
+    "weighted_f2": 0.4287485039856809,
+    "event_balanced_macro_f1": 0.4959377319686814,
+    "accuracy": 0.6894213381555154,
+    "deny_precision": 0.1783592269341735,
+    "deny_recall": 0.2510869565217391,
+    "brier": 0.4996050226600899,
+    "nll": 0.9223717262428157,
+    "ece_10bins": 0.15231127899299352
+  },
+  "beats_all_three_core_metrics": true,
+  "note": "Historical methods and decision rules developed after prior examination of the same held-out groups. Do not assert prospective SOTA.",
+  "elapsed_seconds": 11.828384921999998,
+  "source_archive_members_verified": 31
+}
