@@ -1,0 +1,7 @@
+{
+  "arm": "LLM_ZS",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "quant": "4bit-fp16",
+  "shots_row_ids": [],
+  "minutes": 11.4
+}
