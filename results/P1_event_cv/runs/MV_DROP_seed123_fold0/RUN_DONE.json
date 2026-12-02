@@ -1,0 +1,7 @@
+{
+  "arm": "MV_DROP",
+  "seed": 123,
+  "fold": 0,
+  "best_val_sel_macro_f1": 0.5759821047532924,
+  "best_epoch": 4
+}
