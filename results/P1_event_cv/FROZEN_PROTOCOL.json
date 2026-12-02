@@ -1,0 +1,201 @@
+{
+  "CONFIG": {
+    "protocol": "RE2019_49EV",
+    "event_csv": null,
+    "event_folds": 3,
+    "inner_val_folds": 5,
+    "context_mode": "source_parent",
+    "inner_seed": 42,
+    "time_budget_hours": 10.3,
+    "split_seed": 2026,
+    "model": "microsoft/deberta-v3-base",
+    "arms": [
+      "REPLY_CE",
+      "PAIR_CE",
+      "MV_DROP",
+      "MV_CCR",
+      "REL_ONTO"
+    ],
+    "n_shuffled_ontologies": 20,
+    "seeds": [
+      42,
+      123,
+      2024,
+      7,
+      3407
+    ],
+    "epochs": 4,
+    "patience": 2,
+    "batch_size": 16,
+    "eval_batch_size": 64,
+    "max_length": 160,
+    "lr_backbone": 2e-05,
+    "lr_head": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "grad_checkpointing": false,
+    "max_skipped_batches": 10,
+    "ctx_drop": 0.5,
+    "ccr_beta": 1.0,
+    "run_llm": true,
+    "llm_candidates": [
+      [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "4bit-fp16"
+      ],
+      [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "4bit-fp32"
+      ],
+      [
+        "Qwen/Qwen2.5-3B-Instruct",
+        "fp32"
+      ]
+    ],
+    "llm_shots_per_class": 1,
+    "llm_batch_size": 6,
+    "llm_max_chars": 300,
+    "odds_deny": [
+      0.8,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "odds_support": [
+      0.8,
+      1.0,
+      1.25,
+      1.5
+    ],
+    "j_alpha": [
+      0.1,
+      0.25,
+      0.4
+    ],
+    "j_odds_support": [
+      0.85,
+      1.0,
+      1.15
+    ],
+    "j_odds_deny": [
+      0.8,
+      1.0,
+      1.25,
+      1.5
+    ],
+    "j_lambda1": [
+      0.0,
+      0.06,
+      0.12,
+      0.24
+    ],
+    "j_lambda2": [
+      0.0,
+      0.04,
+      0.08,
+      0.16
+    ],
+    "j_kappa": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "j_default": [
+      0.12,
+      0.08,
+      1.0
+    ],
+    "conformal_alpha": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "bootstrap_reps": 2000,
+    "contrasts": [
+      [
+        "PAIR_CE",
+        "REPLY_CE",
+        "C1_target_context"
+      ],
+      [
+        "MV_DROP",
+        "PAIR_CE",
+        "C5_context_dropout"
+      ],
+      [
+        "MV_CCR",
+        "MV_DROP",
+        "C6_consistency_term"
+      ],
+      [
+        "MV_CCR",
+        "REPLY_CE",
+        "C7_proposed_vs_best_baseline"
+      ],
+      [
+        "MV_CCR",
+        "LLM_FS",
+        "C8_proposed_vs_llm_fewshot"
+      ],
+      [
+        "LLM_FS",
+        "LLM_ZS",
+        "C9_llm_fewshot_vs_zeroshot"
+      ],
+      [
+        "MV_CCR",
+        "TFIDF_LR",
+        "C10_proposed_vs_tfidf"
+      ]
+    ],
+    "primary_contrasts": [
+      "C1_target_context",
+      "C6_consistency_term",
+      "C7_proposed_vs_best_baseline"
+    ],
+    "n_error_sample": 50,
+    "paper_reference": {
+      "S38_EVCM": {
+        "macro_f1": 0.5236,
+        "deny_f1": 0.2063,
+        "weighted_f2": 0.4287,
+        "event_balanced": 0.4959
+      },
+      "S41_EVMVF": {
+        "macro_f1": 0.5245,
+        "deny_f1": 0.2127,
+        "weighted_f2": 0.4301,
+        "event_balanced": 0.4963
+      },
+      "S37_GATED": {
+        "macro_f1": 0.5149,
+        "deny_f1": 0.2066,
+        "weighted_f2": 0.431,
+        "event_balanced": 0.505
+      }
+    }
+  },
+  "ARMS": {
+    "REPLY_CE": {
+      "view": "REPLY"
+    },
+    "PAIR_CE": {
+      "view": "PAIR"
+    },
+    "MV_DROP": {
+      "view": "MV",
+      "mode": "drop"
+    },
+    "MV_CCR": {
+      "view": "MV",
+      "mode": "ccr"
+    },
+    "REL_ONTO": {
+      "view": "REL"
+    }
+  },
+  "start_time": 1796124294.486169
+}

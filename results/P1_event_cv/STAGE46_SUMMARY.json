@@ -1,0 +1,320 @@
+{
+  "ontology": {
+    "base_direct_view": "REPLY_CE",
+    "seeds": [
+      7,
+      42,
+      123,
+      2024,
+      3407
+    ],
+    "relation_model": {
+      "n_test_with_abduced_relation": 5925,
+      "relation_macro_f1": 0.4834479706483008,
+      "relation_f1_per_class": {
+        "agree": 0.364,
+        "disagree": 0.126,
+        "ask": 0.5681,
+        "neutral": 0.8756
+      },
+      "train_relation_label_counts": {
+        "agree": 873,
+        "disagree": 437,
+        "ask": 720,
+        "neutral": 6914
+      }
+    },
+    "owl_parity": {
+      "n": 3000,
+      "mini_reasoner_parity": 1.0,
+      "owlrl_parity": 1.0,
+      "owlrl_multiple_inferences": 0,
+      "owlrl_version": "7.6.2",
+      "rdflib_version": "7.6.0"
+    },
+    "fusion_weights_direct_vs_onto": [
+      {
+        "seed": 7,
+        "fold": 0,
+        "w_direct_onto": [
+          0.3516,
+          0.5784
+        ]
+      },
+      {
+        "seed": 7,
+        "fold": 1,
+        "w_direct_onto": [
+          0.7372,
+          0.2417
+        ]
+      },
+      {
+        "seed": 7,
+        "fold": 2,
+        "w_direct_onto": [
+          0.7075,
+          0.2811
+        ]
+      },
+      {
+        "seed": 42,
+        "fold": 0,
+        "w_direct_onto": [
+          0.503,
+          0.444
+        ]
+      },
+      {
+        "seed": 42,
+        "fold": 1,
+        "w_direct_onto": [
+          0.6138,
+          0.3846
+        ]
+      },
+      {
+        "seed": 42,
+        "fold": 2,
+        "w_direct_onto": [
+          0.7413,
+          0.2538
+        ]
+      },
+      {
+        "seed": 123,
+        "fold": 0,
+        "w_direct_onto": [
+          0.5011,
+          0.4031
+        ]
+      },
+      {
+        "seed": 123,
+        "fold": 1,
+        "w_direct_onto": [
+          0.639,
+          0.3565
+        ]
+      },
+      {
+        "seed": 123,
+        "fold": 2,
+        "w_direct_onto": [
+          0.7614,
+          0.1979
+        ]
+      },
+      {
+        "seed": 2024,
+        "fold": 0,
+        "w_direct_onto": [
+          0.4413,
+          0.4879
+        ]
+      },
+      {
+        "seed": 2024,
+        "fold": 1,
+        "w_direct_onto": [
+          0.7208,
+          0.2605
+        ]
+      },
+      {
+        "seed": 2024,
+        "fold": 2,
+        "w_direct_onto": [
+          0.6156,
+          0.3794
+        ]
+      },
+      {
+        "seed": 3407,
+        "fold": 0,
+        "w_direct_onto": [
+          0.4759,
+          0.4508
+        ]
+      },
+      {
+        "seed": 3407,
+        "fold": 1,
+        "w_direct_onto": [
+          0.6543,
+          0.3357
+        ]
+      },
+      {
+        "seed": 3407,
+        "fold": 2,
+        "w_direct_onto": [
+          0.674,
+          0.3028
+        ]
+      }
+    ],
+    "corrections_vs_breaks": {
+      "corrected": 212,
+      "broken": 97
+    },
+    "coverage": {
+      "test_replies_with_parent": 6211,
+      "deep_replies": 2616
+    }
+  },
+  "arms": [
+    "TFIDF_LR",
+    "LLM_ZS",
+    "LLM_FS",
+    "REPLY_CE",
+    "PAIR_CE",
+    "MV_DROP",
+    "MV_CCR"
+  ],
+  "base_selected_on_val_sel": "REPLY_CE",
+  "val_sel_macro_f1": {
+    "TFIDF_LR": 0.38705238273242254,
+    "LLM_ZS": 0.3051666124920868,
+    "LLM_FS": 0.4132201034996454,
+    "REPLY_CE": 0.5910762129264465,
+    "PAIR_CE": 0.5761992254158855,
+    "MV_DROP": 0.5763748460273183,
+    "MV_CCR": 0.5688546564946052,
+    "FUSED_NLL_STACK": 0.6169802370239773
+  },
+  "fusion_weights": [
+    {
+      "TFIDF_LR": 0.2816,
+      "LLM_ZS": 0.0606,
+      "LLM_FS": 0.0,
+      "REPLY_CE": 0.1042,
+      "PAIR_CE": 0.2138,
+      "MV_DROP": 0.5867,
+      "MV_CCR": 0.0143
+    },
+    {
+      "TFIDF_LR": 0.1303,
+      "LLM_ZS": 0.0,
+      "LLM_FS": 0.261,
+      "REPLY_CE": 0.1894,
+      "PAIR_CE": 0.1851,
+      "MV_DROP": 0.4753,
+      "MV_CCR": 0.0648
+    },
+    {
+      "TFIDF_LR": 0.0,
+      "LLM_ZS": 0.5443,
+      "LLM_FS": 0.2465,
+      "REPLY_CE": 0.2822,
+      "PAIR_CE": 0.4629,
+      "MV_DROP": 0.0,
+      "MV_CCR": 0.3392
+    }
+  ],
+  "J_summary": {
+    "base_view_selected_on_val": "REPLY_CE",
+    "n_settings": 80,
+    "n_distinct_selections": 3,
+    "test_macro_f1_min": 0.5527195323996092,
+    "test_macro_f1_median": 0.5530191664271908,
+    "test_macro_f1_max": 0.553844744786901,
+    "test_deny_f1_min": 0.27994616419919244,
+    "test_deny_f1_max": 0.29411764705882354,
+    "paper_default": {
+      "selected": "BLEND|MV_DROP|0.4|S1.0|D1.5 / BLEND|LLM_ZS|0.25|S0.85|D1.0 / BLEND|LLM_FS|0.4|S0.85|D0.8",
+      "macro_f1": 0.5527195323996092,
+      "deny_f1": 0.28763440860215056
+    },
+    "macro_only_selection(l1=l2=kappa=0)": {
+      "selected": "BLEND|MV_DROP|0.4|S1.0|D1.5 / LOGPOOL|MV_DROP|0.4|S1.0|D1.5 / BLEND|LLM_FS|0.4|S0.85|D0.8",
+      "macro_f1": 0.553844744786901,
+      "deny_f1": 0.27994616419919244
+    },
+    "parameter_free_NLL_stack_argmax": {
+      "macro_f1": 0.548778426697213,
+      "deny_f1": 0.24065040650406505,
+      "support_f1": 0.5325814536340853,
+      "nll": 0.7054129554636501,
+      "ece": 0.03392450856583913
+    },
+    "parameter_free_NLL_stack_prior": {
+      "macro_f1": 0.5164170768424002,
+      "deny_f1": 0.25210084033613445,
+      "support_f1": 0.5423892100192679,
+      "nll": 0.7054129554636501,
+      "ece": 0.03392450856583913
+    },
+    "note": "Selection uses val_sel only; test metrics shown for every coefficient setting to expose sensitivity."
+  },
+  "n_test_labeled": 6636,
+  "n_test_groups": 49,
+  "complete_seeds_per_arm": {
+    "LLM_FS": [
+      0
+    ],
+    "LLM_ZS": [
+      0
+    ],
+    "MV_CCR": [
+      7,
+      42,
+      123,
+      2024,
+      3407
+    ],
+    "MV_DROP": [
+      7,
+      42,
+      123,
+      2024,
+      3407
+    ],
+    "PAIR_CE": [
+      7,
+      42,
+      123,
+      2024,
+      3407
+    ],
+    "REL_ONTO": [
+      7,
+      42,
+      123,
+      2024,
+      3407
+    ],
+    "REPLY_CE": [
+      7,
+      42,
+      123,
+      2024,
+      3407
+    ],
+    "TFIDF_LR": [
+      0
+    ]
+  },
+  "status": "COMPLETED",
+  "paper_reference_same_corpus_same_outer_folds": {
+    "S38_EVCM": {
+      "macro_f1": 0.5236,
+      "deny_f1": 0.2063,
+      "weighted_f2": 0.4287,
+      "event_balanced": 0.4959
+    },
+    "S41_EVMVF": {
+      "macro_f1": 0.5245,
+      "deny_f1": 0.2127,
+      "weighted_f2": 0.4301,
+      "event_balanced": 0.4963
+    },
+    "S37_GATED": {
+      "macro_f1": 0.5149,
+      "deny_f1": 0.2066,
+      "weighted_f2": 0.431,
+      "event_balanced": 0.505
+    }
+  },
+  "protocol_note": "Manuscript corpus: 6,636 posts, 49 events, GroupKFold(3) outer folds as in v12."
+}

@@ -1,0 +1,164 @@
+{
+  "base_direct_view": "REPLY_CE",
+  "seeds": [
+    7,
+    42,
+    123,
+    2024,
+    3407
+  ],
+  "relation_model": {
+    "n_test_with_abduced_relation": 5925,
+    "relation_macro_f1": 0.4834479706483008,
+    "relation_f1_per_class": {
+      "agree": 0.364,
+      "disagree": 0.126,
+      "ask": 0.5681,
+      "neutral": 0.8756
+    },
+    "train_relation_label_counts": {
+      "agree": 873,
+      "disagree": 437,
+      "ask": 720,
+      "neutral": 6914
+    }
+  },
+  "owl_parity": {
+    "n": 3000,
+    "mini_reasoner_parity": 1.0,
+    "owlrl_parity": 1.0,
+    "owlrl_multiple_inferences": 0,
+    "owlrl_version": "7.6.2",
+    "rdflib_version": "7.6.0"
+  },
+  "fusion_weights_direct_vs_onto": [
+    {
+      "seed": 7,
+      "fold": 0,
+      "w_direct_onto": [
+        0.3516,
+        0.5784
+      ]
+    },
+    {
+      "seed": 7,
+      "fold": 1,
+      "w_direct_onto": [
+        0.7372,
+        0.2417
+      ]
+    },
+    {
+      "seed": 7,
+      "fold": 2,
+      "w_direct_onto": [
+        0.7075,
+        0.2811
+      ]
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "w_direct_onto": [
+        0.503,
+        0.444
+      ]
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "w_direct_onto": [
+        0.6138,
+        0.3846
+      ]
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "w_direct_onto": [
+        0.7413,
+        0.2538
+      ]
+    },
+    {
+      "seed": 123,
+      "fold": 0,
+      "w_direct_onto": [
+        0.5011,
+        0.4031
+      ]
+    },
+    {
+      "seed": 123,
+      "fold": 1,
+      "w_direct_onto": [
+        0.639,
+        0.3565
+      ]
+    },
+    {
+      "seed": 123,
+      "fold": 2,
+      "w_direct_onto": [
+        0.7614,
+        0.1979
+      ]
+    },
+    {
+      "seed": 2024,
+      "fold": 0,
+      "w_direct_onto": [
+        0.4413,
+        0.4879
+      ]
+    },
+    {
+      "seed": 2024,
+      "fold": 1,
+      "w_direct_onto": [
+        0.7208,
+        0.2605
+      ]
+    },
+    {
+      "seed": 2024,
+      "fold": 2,
+      "w_direct_onto": [
+        0.6156,
+        0.3794
+      ]
+    },
+    {
+      "seed": 3407,
+      "fold": 0,
+      "w_direct_onto": [
+        0.4759,
+        0.4508
+      ]
+    },
+    {
+      "seed": 3407,
+      "fold": 1,
+      "w_direct_onto": [
+        0.6543,
+        0.3357
+      ]
+    },
+    {
+      "seed": 3407,
+      "fold": 2,
+      "w_direct_onto": [
+        0.674,
+        0.3028
+      ]
+    }
+  ],
+  "corrections_vs_breaks": {
+    "corrected": 212,
+    "broken": 97
+  },
+  "coverage": {
+    "test_replies_with_parent": 6211,
+    "deep_replies": 2616
+  }
+}

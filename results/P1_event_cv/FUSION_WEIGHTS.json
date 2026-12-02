@@ -1,0 +1,29 @@
+[
+  {
+    "TFIDF_LR": 0.2816,
+    "LLM_ZS": 0.0606,
+    "LLM_FS": 0.0,
+    "REPLY_CE": 0.1042,
+    "PAIR_CE": 0.2138,
+    "MV_DROP": 0.5867,
+    "MV_CCR": 0.0143
+  },
+  {
+    "TFIDF_LR": 0.1303,
+    "LLM_ZS": 0.0,
+    "LLM_FS": 0.261,
+    "REPLY_CE": 0.1894,
+    "PAIR_CE": 0.1851,
+    "MV_DROP": 0.4753,
+    "MV_CCR": 0.0648
+  },
+  {
+    "TFIDF_LR": 0.0,
+    "LLM_ZS": 0.5443,
+    "LLM_FS": 0.2465,
+    "REPLY_CE": 0.2822,
+    "PAIR_CE": 0.4629,
+    "MV_DROP": 0.0,
+    "MV_CCR": 0.3392
+  }
+]
