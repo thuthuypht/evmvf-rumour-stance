@@ -1,0 +1,72 @@
+{
+  "arms": [
+    "TFIDF_LR",
+    "LLM_ZS",
+    "LLM_FS",
+    "REPLY_CE",
+    "PAIR_CE",
+    "MV_DROP",
+    "MV_CCR"
+  ],
+  "base_selected_on_val_sel": "REPLY_CE",
+  "val_sel_macro_f1": {
+    "TFIDF_LR": 0.30631029489881595,
+    "LLM_ZS": 0.3617568630729624,
+    "LLM_FS": 0.2939046259597773,
+    "REPLY_CE": 0.5246721284667714,
+    "PAIR_CE": 0.48693106381527645,
+    "MV_DROP": 0.49427863198710226,
+    "MV_CCR": 0.5032339646147165,
+    "FUSED_NLL_STACK": 0.49764745948756917
+  },
+  "fusion_weights": [
+    {
+      "TFIDF_LR": 0.0946,
+      "LLM_ZS": 0.3585,
+      "LLM_FS": 0.0094,
+      "REPLY_CE": 0.2817,
+      "PAIR_CE": 0.0,
+      "MV_DROP": 0.7161,
+      "MV_CCR": 0.0
+    }
+  ],
+  "J_summary": {
+    "base_view_selected_on_val": "REPLY_CE",
+    "n_settings": 80,
+    "n_distinct_selections": 2,
+    "test_macro_f1_min": 0.5187953672838236,
+    "test_macro_f1_median": 0.5187953672838236,
+    "test_macro_f1_max": 0.5215565132634704,
+    "test_deny_f1_min": 0.5226130653266332,
+    "test_deny_f1_max": 0.5263157894736842,
+    "paper_default": {
+      "selected": "LOGPOOL|MV_DROP|0.25|S0.85|D1.25",
+      "macro_f1": 0.5187953672838236,
+      "deny_f1": 0.5226130653266332
+    },
+    "macro_only_selection(l1=l2=kappa=0)": {
+      "selected": "LOGPOOL|MV_DROP|0.25|S0.85|D1.25",
+      "macro_f1": 0.5187953672838236,
+      "deny_f1": 0.5226130653266332
+    },
+    "parameter_free_NLL_stack_argmax": {
+      "macro_f1": 0.538275071319708,
+      "deny_f1": 0.574468085106383,
+      "support_f1": 0.07017543859649122,
+      "nll": 0.45023808255086745,
+      "ece": 0.02944310646103636
+    },
+    "parameter_free_NLL_stack_prior": {
+      "macro_f1": 0.4736487659985744,
+      "deny_f1": 0.5087108013937283,
+      "support_f1": 0.1696113074204947,
+      "nll": 0.45023808255086745,
+      "ece": 0.02944310646103636
+    },
+    "note": "Selection uses val_sel only; test metrics shown for every coefficient setting to expose sensitivity."
+  },
+  "n_test_labeled": 1675,
+  "n_test_groups": 81,
+  "status": "COMPLETED",
+  "protocol_note": "HF derivative split; not the official RumourEval-2019 1,872-post test."
+}

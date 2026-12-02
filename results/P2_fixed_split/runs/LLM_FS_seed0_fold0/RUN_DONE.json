@@ -1,0 +1,12 @@
+{
+  "arm": "LLM_FS",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "quant": "4bit-fp16",
+  "shots_row_ids": [
+    "train_3585",
+    "train_3010",
+    "train_1145",
+    "train_422"
+  ],
+  "minutes": 45.7
+}

@@ -1,0 +1,35 @@
+{
+  "base_view_selected_on_val": "REPLY_CE",
+  "n_settings": 80,
+  "n_distinct_selections": 2,
+  "test_macro_f1_min": 0.5187953672838236,
+  "test_macro_f1_median": 0.5187953672838236,
+  "test_macro_f1_max": 0.5215565132634704,
+  "test_deny_f1_min": 0.5226130653266332,
+  "test_deny_f1_max": 0.5263157894736842,
+  "paper_default": {
+    "selected": "LOGPOOL|MV_DROP|0.25|S0.85|D1.25",
+    "macro_f1": 0.5187953672838236,
+    "deny_f1": 0.5226130653266332
+  },
+  "macro_only_selection(l1=l2=kappa=0)": {
+    "selected": "LOGPOOL|MV_DROP|0.25|S0.85|D1.25",
+    "macro_f1": 0.5187953672838236,
+    "deny_f1": 0.5226130653266332
+  },
+  "parameter_free_NLL_stack_argmax": {
+    "macro_f1": 0.538275071319708,
+    "deny_f1": 0.574468085106383,
+    "support_f1": 0.07017543859649122,
+    "nll": 0.45023808255086745,
+    "ece": 0.02944310646103636
+  },
+  "parameter_free_NLL_stack_prior": {
+    "macro_f1": 0.4736487659985744,
+    "deny_f1": 0.5087108013937283,
+    "support_f1": 0.1696113074204947,
+    "nll": 0.45023808255086745,
+    "ece": 0.02944310646103636
+  },
+  "note": "Selection uses val_sel only; test metrics shown for every coefficient setting to expose sensitivity."
+}

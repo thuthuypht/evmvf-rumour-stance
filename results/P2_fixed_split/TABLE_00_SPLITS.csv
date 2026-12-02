@@ -1,0 +1,5 @@
+fold,part,n,groups,support,deny,query,comment
+0,train,4877,326,642,367,373,3495
+0,val_sel,924,19,27,60,52,785
+0,val_cal,516,19,46,19,62,389
+0,test,1675,81,104,100,66,1405

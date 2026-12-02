@@ -1,0 +1,11 @@
+{
+  "EXPLICIT_DENY_MISSED": "Gold Deny with an explicit lexical denial (fake, lie, not true, no) predicted Comment",
+  "IMPLICIT_COUNTER_EVIDENCE": "Gold Deny expressed via counter-evidence, correction or first-hand report",
+  "PARENT_OR_THIRD_PARTY_TARGET": "Stance addresses a parent reply / quoted sub-claim / another user, not the source rumour",
+  "TRUNCATED_OR_MENTION_CHAIN": "Reply text truncated (…) or dominated by @-mentions; insufficient evidence in the pair",
+  "SATIRE_OR_META_SOURCE": "Reply attacks the outlet / satire site / fact-checker rather than the claim",
+  "NEGATIVE_EVALUATION_NOT_DENIAL": "Gold Comment: insult/criticism/negative sentiment without denying the claim",
+  "NEGATION_CUE_FALSE_POSITIVE": "Gold Comment containing negation or \"fake\" cue not aimed at the rumour truth",
+  "SARCASM_HUMOUR": "Irony, jokes or sarcasm",
+  "GOLD_LABEL_QUESTIONABLE": "Annotator judgement: gold label plausibly wrong or genuinely ambiguous"
+}

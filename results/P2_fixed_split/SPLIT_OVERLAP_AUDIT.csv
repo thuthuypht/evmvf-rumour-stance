@@ -1,0 +1,7 @@
+fold,a,b,shared_groups,shared_pairs
+0,train,val_sel,0,0
+0,train,val_cal,0,0
+0,train,test,0,0
+0,val_sel,val_cal,0,0
+0,val_sel,test,0,0
+0,val_cal,test,0,0

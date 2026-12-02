@@ -1,0 +1,7 @@
+{
+  "arm": "REPLY_CE",
+  "seed": 123,
+  "fold": 0,
+  "best_val_sel_macro_f1": 0.47656843118921466,
+  "best_epoch": 3
+}

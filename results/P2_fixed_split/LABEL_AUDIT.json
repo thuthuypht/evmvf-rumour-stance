@@ -1,0 +1,29 @@
+[
+  {
+    "split": "train",
+    "raw_rows": 4879,
+    "missing": 2,
+    "unknown": 0,
+    "excluded_original_rows": [
+      544,
+      545
+    ],
+    "unknown_examples": []
+  },
+  {
+    "split": "validation",
+    "raw_rows": 1440,
+    "missing": 0,
+    "unknown": 0,
+    "excluded_original_rows": [],
+    "unknown_examples": []
+  },
+  {
+    "split": "test",
+    "raw_rows": 1675,
+    "missing": 0,
+    "unknown": 0,
+    "excluded_original_rows": [],
+    "unknown_examples": []
+  }
+]

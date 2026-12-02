@@ -1,0 +1,7 @@
+{
+  "arm": "PAIR_CE",
+  "seed": 3407,
+  "fold": 0,
+  "best_val_sel_macro_f1": 0.4676549914061411,
+  "best_epoch": 4
+}
