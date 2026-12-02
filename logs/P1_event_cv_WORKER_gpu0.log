@@ -1,0 +1,1730 @@
+[STAGE46] TOKENIZER_OK DebertaV2Tokenizer fast= True
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:10, 18.79it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 1183.67it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[STAGE46] PREFLIGHT_PASS REPLY_CE 42 loss 1.3029
+/kaggle/working/stage46.py:947: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  opt.step(); sch.step(); losses.append(float(loss))
+[STAGE46] STEP REPLY_CE 42 ep 1 step 0 loss 1.3029 gn 14.914
+[STAGE46] STEP REPLY_CE 42 ep 1 step 100 loss 1.1594 gn 13.554
+[STAGE46] STEP REPLY_CE 42 ep 1 step 200 loss 0.7728 gn 7.444
+[STAGE46] EPOCH REPLY_CE seed 42 fold 0 {'epoch': 1, 'train_loss': 0.8824002990400158, 'val_sel_macro_f1': 0.5030321285140562, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.48, 'skipped_batches_total': 0, 'seconds': 77.0}
+[STAGE46] STEP REPLY_CE 42 ep 2 step 0 loss 0.7952 gn 8.01
+[STAGE46] STEP REPLY_CE 42 ep 2 step 100 loss 0.8829 gn 5.987
+[STAGE46] STEP REPLY_CE 42 ep 2 step 200 loss 0.7122 gn 4.838
+[STAGE46] EPOCH REPLY_CE seed 42 fold 0 {'epoch': 2, 'train_loss': 0.711708993151568, 'val_sel_macro_f1': 0.5353549039232264, 'val_sel_deny_f1': 0.04081632653061224, 'val_sel_support_f1': 0.5695364238410596, 'skipped_batches_total': 0, 'seconds': 70.6}
+[STAGE46] STEP REPLY_CE 42 ep 3 step 0 loss 0.6551 gn 6.483
+[STAGE46] STEP REPLY_CE 42 ep 3 step 100 loss 0.6797 gn 9.585
+[STAGE46] STEP REPLY_CE 42 ep 3 step 200 loss 0.3993 gn 5.183
+[STAGE46] EPOCH REPLY_CE seed 42 fold 0 {'epoch': 3, 'train_loss': 0.5547250111177924, 'val_sel_macro_f1': 0.542354292049414, 'val_sel_deny_f1': 0.11428571428571428, 'val_sel_support_f1': 0.5609756097560976, 'skipped_batches_total': 0, 'seconds': 70.4}
+[STAGE46] STEP REPLY_CE 42 ep 4 step 0 loss 0.3762 gn 5.57
+[STAGE46] STEP REPLY_CE 42 ep 4 step 100 loss 0.3825 gn 6.264
+[STAGE46] STEP REPLY_CE 42 ep 4 step 200 loss 0.3737 gn 11.594
+[STAGE46] EPOCH REPLY_CE seed 42 fold 0 {'epoch': 4, 'train_loss': 0.4089415677719646, 'val_sel_macro_f1': 0.53548372100092, 'val_sel_deny_f1': 0.1095890410958904, 'val_sel_support_f1': 0.5542168674698795, 'skipped_batches_total': 0, 'seconds': 70.4}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed42_fold0 5.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:20,  9.70it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 625.07it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS PAIR_CE 42 loss 1.2177
+[STAGE46] STEP PAIR_CE 42 ep 1 step 0 loss 1.2177 gn 13.926
+[STAGE46] STEP PAIR_CE 42 ep 1 step 100 loss 1.3153 gn 13.343
+[STAGE46] STEP PAIR_CE 42 ep 1 step 200 loss 0.5547 gn 3.21
+[STAGE46] EPOCH PAIR_CE seed 42 fold 0 {'epoch': 1, 'train_loss': 0.8869037160262969, 'val_sel_macro_f1': 0.3559372989904075, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5693430656934306, 'skipped_batches_total': 0, 'seconds': 114.9}
+[STAGE46] STEP PAIR_CE 42 ep 2 step 0 loss 0.6201 gn 4.064
+[STAGE46] STEP PAIR_CE 42 ep 2 step 100 loss 0.8761 gn 5.499
+[STAGE46] STEP PAIR_CE 42 ep 2 step 200 loss 0.7451 gn 4.707
+[STAGE46] EPOCH PAIR_CE seed 42 fold 0 {'epoch': 2, 'train_loss': 0.7496739537387654, 'val_sel_macro_f1': 0.5069738028968438, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5774647887323944, 'skipped_batches_total': 0, 'seconds': 115.1}
+[STAGE46] STEP PAIR_CE 42 ep 3 step 0 loss 0.6903 gn 6.157
+[STAGE46] STEP PAIR_CE 42 ep 3 step 100 loss 0.8614 gn 7.179
+[STAGE46] STEP PAIR_CE 42 ep 3 step 200 loss 0.5549 gn 6.553
+[STAGE46] EPOCH PAIR_CE seed 42 fold 0 {'epoch': 3, 'train_loss': 0.6263947214769281, 'val_sel_macro_f1': 0.5160914163597323, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5793103448275863, 'skipped_batches_total': 0, 'seconds': 114.8}
+[STAGE46] STEP PAIR_CE 42 ep 4 step 0 loss 0.5533 gn 5.207
+[STAGE46] STEP PAIR_CE 42 ep 4 step 100 loss 0.5231 gn 8.144
+[STAGE46] STEP PAIR_CE 42 ep 4 step 200 loss 0.3956 gn 5.968
+[STAGE46] EPOCH PAIR_CE seed 42 fold 0 {'epoch': 4, 'train_loss': 0.5124394617578834, 'val_sel_macro_f1': 0.5799046449697838, 'val_sel_deny_f1': 0.21052631578947367, 'val_sel_support_f1': 0.5882352941176471, 'skipped_batches_total': 0, 'seconds': 115.5}
+[STAGE46] RUN_DONE gpu0 PAIR_CE_seed42_fold0 8.4 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.66it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 746.02it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 42 loss 1.2642
+[STAGE46] STEP MV_DROP 42 ep 1 step 0 loss 1.2821 gn 14.779
+[STAGE46] STEP MV_DROP 42 ep 1 step 100 loss 1.4169 gn 12.115
+[STAGE46] STEP MV_DROP 42 ep 1 step 200 loss 0.646 gn 4.518
+[STAGE46] EPOCH MV_DROP seed 42 fold 0 {'epoch': 1, 'train_loss': 0.9050120768915628, 'val_sel_macro_f1': 0.4767682490458015, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5648854961832062, 'skipped_batches_total': 0, 'seconds': 109.5}
+[STAGE46] STEP MV_DROP 42 ep 2 step 0 loss 0.7902 gn 5.118
+[STAGE46] STEP MV_DROP 42 ep 2 step 100 loss 0.8676 gn 5.359
+[STAGE46] STEP MV_DROP 42 ep 2 step 200 loss 0.6302 gn 3.775
+[STAGE46] EPOCH MV_DROP seed 42 fold 0 {'epoch': 2, 'train_loss': 0.74173502602439, 'val_sel_macro_f1': 0.5202984883702337, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5637583892617449, 'skipped_batches_total': 0, 'seconds': 110.7}
+[STAGE46] STEP MV_DROP 42 ep 3 step 0 loss 0.7906 gn 6.41
+[STAGE46] STEP MV_DROP 42 ep 3 step 100 loss 0.7018 gn 7.16
+[STAGE46] STEP MV_DROP 42 ep 3 step 200 loss 0.5494 gn 7.053
+[STAGE46] EPOCH MV_DROP seed 42 fold 0 {'epoch': 3, 'train_loss': 0.6286044491517947, 'val_sel_macro_f1': 0.5443381465216066, 'val_sel_deny_f1': 0.0784313725490196, 'val_sel_support_f1': 0.5679012345679012, 'skipped_batches_total': 0, 'seconds': 111.4}
+[STAGE46] STEP MV_DROP 42 ep 4 step 0 loss 0.4584 gn 7.08
+[STAGE46] STEP MV_DROP 42 ep 4 step 100 loss 0.5146 gn 5.739
+[STAGE46] STEP MV_DROP 42 ep 4 step 200 loss 0.5001 gn 11.663
+[STAGE46] EPOCH MV_DROP seed 42 fold 0 {'epoch': 4, 'train_loss': 0.5141906283327923, 'val_sel_macro_f1': 0.5749208832319694, 'val_sel_deny_f1': 0.22580645161290322, 'val_sel_support_f1': 0.5503355704697986, 'skipped_batches_total': 0, 'seconds': 110.8}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed42_fold0 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:15, 12.38it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 779.86it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_CCR 42 loss 1.3409
+[STAGE46] STEP MV_CCR 42 ep 1 step 0 loss 1.3409 gn 14.324
+[STAGE46] STEP MV_CCR 42 ep 1 step 100 loss 1.4751 gn 10.765
+[STAGE46] STEP MV_CCR 42 ep 1 step 200 loss 0.7101 gn 3.78
+[STAGE46] EPOCH MV_CCR seed 42 fold 0 {'epoch': 1, 'train_loss': 0.9265916295673536, 'val_sel_macro_f1': 0.4283155778353499, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5693430656934306, 'skipped_batches_total': 0, 'seconds': 171.4}
+[STAGE46] STEP MV_CCR 42 ep 2 step 0 loss 0.7739 gn 4.863
+[STAGE46] STEP MV_CCR 42 ep 2 step 100 loss 0.9946 gn 4.386
+[STAGE46] STEP MV_CCR 42 ep 2 step 200 loss 0.7496 gn 3.395
+[STAGE46] EPOCH MV_CCR seed 42 fold 0 {'epoch': 2, 'train_loss': 0.7574201550172723, 'val_sel_macro_f1': 0.532799978340914, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5921052631578947, 'skipped_batches_total': 0, 'seconds': 172.1}
+[STAGE46] STEP MV_CCR 42 ep 3 step 0 loss 0.8055 gn 6.239
+[STAGE46] STEP MV_CCR 42 ep 3 step 100 loss 0.8792 gn 6.93
+[STAGE46] STEP MV_CCR 42 ep 3 step 200 loss 0.5382 gn 5.884
+[STAGE46] EPOCH MV_CCR seed 42 fold 0 {'epoch': 3, 'train_loss': 0.6434647221352168, 'val_sel_macro_f1': 0.5314327325997343, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5906040268456376, 'skipped_batches_total': 0, 'seconds': 172.3}
+[STAGE46] STEP MV_CCR 42 ep 4 step 0 loss 0.5348 gn 5.548
+[STAGE46] STEP MV_CCR 42 ep 4 step 100 loss 0.4911 gn 4.406
+[STAGE46] STEP MV_CCR 42 ep 4 step 200 loss 0.4783 gn 7.025
+[STAGE46] EPOCH MV_CCR seed 42 fold 0 {'epoch': 4, 'train_loss': 0.5361718537582867, 'val_sel_macro_f1': 0.5860772948057662, 'val_sel_deny_f1': 0.1724137931034483, 'val_sel_support_f1': 0.5986394557823129, 'skipped_batches_total': 0, 'seconds': 173.1}
+[STAGE46] RUN_DONE gpu0 MV_CCR_seed42_fold0 12.4 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.52it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 675.77it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 42 loss 1.288
+[STAGE46] STEP REL_ONTO 42 ep 1 step 0 loss 1.288 gn 12.768
+[STAGE46] STEP REL_ONTO 42 ep 1 step 100 loss 0.8404 gn 5.382
+[STAGE46] EPOCH REL_ONTO seed 42 fold 0 {'epoch': 1, 'train_loss': 0.793284364854512, 'val_sel_macro_f1': 0.23962703603158933, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.09375, 'skipped_batches_total': 0, 'seconds': 87.8}
+[STAGE46] STEP REL_ONTO 42 ep 2 step 0 loss 0.8723 gn 5.501
+[STAGE46] STEP REL_ONTO 42 ep 2 step 100 loss 1.0915 gn 5.44
+[STAGE46] EPOCH REL_ONTO seed 42 fold 0 {'epoch': 2, 'train_loss': 0.6446523377266915, 'val_sel_macro_f1': 0.4547656556830869, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.2597402597402597, 'skipped_batches_total': 0, 'seconds': 89.0}
+[STAGE46] STEP REL_ONTO 42 ep 3 step 0 loss 0.7242 gn 4.126
+[STAGE46] STEP REL_ONTO 42 ep 3 step 100 loss 0.3314 gn 5.685
+[STAGE46] EPOCH REL_ONTO seed 42 fold 0 {'epoch': 3, 'train_loss': 0.5215088516149832, 'val_sel_macro_f1': 0.5017606386617863, 'val_sel_deny_f1': 0.1935483870967742, 'val_sel_support_f1': 0.30434782608695654, 'skipped_batches_total': 0, 'seconds': 89.2}
+[STAGE46] STEP REL_ONTO 42 ep 4 step 0 loss 0.2923 gn 3.653
+[STAGE46] STEP REL_ONTO 42 ep 4 step 100 loss 0.171 gn 7.63
+[STAGE46] EPOCH REL_ONTO seed 42 fold 0 {'epoch': 4, 'train_loss': 0.4176632427084057, 'val_sel_macro_f1': 0.5161900531607372, 'val_sel_deny_f1': 0.24242424242424243, 'val_sel_support_f1': 0.30952380952380953, 'skipped_batches_total': 0, 'seconds': 88.6}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed42_fold0 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:20,  9.51it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 611.72it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 42 loss 1.3058
+[STAGE46] STEP REPLY_CE 42 ep 1 step 0 loss 1.3058 gn 23.591
+[STAGE46] STEP REPLY_CE 42 ep 1 step 100 loss 0.7255 gn 4.942
+[STAGE46] STEP REPLY_CE 42 ep 1 step 200 loss 0.7282 gn 5.306
+[STAGE46] EPOCH REPLY_CE seed 42 fold 1 {'epoch': 1, 'train_loss': 0.8537370229616833, 'val_sel_macro_f1': 0.4846561670024938, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.6081081081081081, 'skipped_batches_total': 0, 'seconds': 77.3}
+[STAGE46] STEP REPLY_CE 42 ep 2 step 0 loss 0.5441 gn 4.264
+[STAGE46] STEP REPLY_CE 42 ep 2 step 100 loss 0.3639 gn 6.371
+[STAGE46] STEP REPLY_CE 42 ep 2 step 200 loss 0.9306 gn 7.953
+[STAGE46] EPOCH REPLY_CE seed 42 fold 1 {'epoch': 2, 'train_loss': 0.658402637295101, 'val_sel_macro_f1': 0.5877050351114818, 'val_sel_deny_f1': 0.27450980392156865, 'val_sel_support_f1': 0.5660377358490566, 'skipped_batches_total': 0, 'seconds': 75.6}
+[STAGE46] STEP REPLY_CE 42 ep 3 step 0 loss 0.2753 gn 4.331
+[STAGE46] STEP REPLY_CE 42 ep 3 step 100 loss 0.9259 gn 8.941
+[STAGE46] STEP REPLY_CE 42 ep 3 step 200 loss 0.6264 gn 6.707
+[STAGE46] EPOCH REPLY_CE seed 42 fold 1 {'epoch': 3, 'train_loss': 0.5215778939677898, 'val_sel_macro_f1': 0.5654604150430135, 'val_sel_deny_f1': 0.23255813953488372, 'val_sel_support_f1': 0.5421686746987951, 'skipped_batches_total': 0, 'seconds': 76.0}
+[STAGE46] STEP REPLY_CE 42 ep 4 step 0 loss 0.223 gn 3.667
+[STAGE46] STEP REPLY_CE 42 ep 4 step 100 loss 0.5044 gn 10.668
+[STAGE46] STEP REPLY_CE 42 ep 4 step 200 loss 0.2045 gn 14.432
+[STAGE46] EPOCH REPLY_CE seed 42 fold 1 {'epoch': 4, 'train_loss': 0.4084565605302364, 'val_sel_macro_f1': 0.5929984934470611, 'val_sel_deny_f1': 0.35294117647058826, 'val_sel_support_f1': 0.5176470588235295, 'skipped_batches_total': 0, 'seconds': 77.9}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed42_fold1 5.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.16it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 716.70it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS PAIR_CE 42 loss 1.216
+[STAGE46] STEP PAIR_CE 42 ep 1 step 0 loss 1.216 gn 22.437
+[STAGE46] STEP PAIR_CE 42 ep 1 step 100 loss 0.6136 gn 3.975
+[STAGE46] STEP PAIR_CE 42 ep 1 step 200 loss 0.6119 gn 3.341
+[STAGE46] EPOCH PAIR_CE seed 42 fold 1 {'epoch': 1, 'train_loss': 0.8461833400426856, 'val_sel_macro_f1': 0.3557292652657706, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5666666666666667, 'skipped_batches_total': 0, 'seconds': 113.5}
+[STAGE46] STEP PAIR_CE 42 ep 2 step 0 loss 0.6412 gn 2.975
+[STAGE46] STEP PAIR_CE 42 ep 2 step 100 loss 0.4126 gn 5.349
+[STAGE46] STEP PAIR_CE 42 ep 2 step 200 loss 1.0338 gn 6.989
+[STAGE46] EPOCH PAIR_CE seed 42 fold 1 {'epoch': 2, 'train_loss': 0.6876500053106299, 'val_sel_macro_f1': 0.5661376486934296, 'val_sel_deny_f1': 0.2, 'val_sel_support_f1': 0.5793103448275863, 'skipped_batches_total': 0, 'seconds': 112.5}
+[STAGE46] STEP PAIR_CE 42 ep 3 step 0 loss 0.4232 gn 8.144
+[STAGE46] STEP PAIR_CE 42 ep 3 step 100 loss 0.9941 gn 8.343
+[STAGE46] STEP PAIR_CE 42 ep 3 step 200 loss 0.4144 gn 6.006
+[STAGE46] EPOCH PAIR_CE seed 42 fold 1 {'epoch': 3, 'train_loss': 0.5686211729251244, 'val_sel_macro_f1': 0.553544155026205, 'val_sel_deny_f1': 0.25, 'val_sel_support_f1': 0.5793103448275863, 'skipped_batches_total': 0, 'seconds': 114.1}
+[STAGE46] STEP PAIR_CE 42 ep 4 step 0 loss 0.2686 gn 3.875
+[STAGE46] STEP PAIR_CE 42 ep 4 step 100 loss 0.5554 gn 7.14
+[STAGE46] STEP PAIR_CE 42 ep 4 step 200 loss 0.2204 gn 8.233
+[STAGE46] EPOCH PAIR_CE seed 42 fold 1 {'epoch': 4, 'train_loss': 0.46694922753146306, 'val_sel_macro_f1': 0.5989938188468104, 'val_sel_deny_f1': 0.35555555555555557, 'val_sel_support_f1': 0.5633802816901409, 'skipped_batches_total': 0, 'seconds': 113.9}
+[STAGE46] RUN_DONE gpu0 PAIR_CE_seed42_fold1 8.2 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.69it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 748.63it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 42 loss 1.2821
+[STAGE46] STEP MV_DROP 42 ep 1 step 0 loss 1.2451 gn 22.947
+[STAGE46] STEP MV_DROP 42 ep 1 step 100 loss 0.6669 gn 4.571
+[STAGE46] STEP MV_DROP 42 ep 1 step 200 loss 0.6781 gn 5.843
+[STAGE46] EPOCH MV_DROP seed 42 fold 1 {'epoch': 1, 'train_loss': 0.8761368131148066, 'val_sel_macro_f1': 0.43803348876642645, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.576, 'skipped_batches_total': 0, 'seconds': 109.3}
+[STAGE46] STEP MV_DROP 42 ep 2 step 0 loss 0.5817 gn 3.262
+[STAGE46] STEP MV_DROP 42 ep 2 step 100 loss 0.3698 gn 6.394
+[STAGE46] STEP MV_DROP 42 ep 2 step 200 loss 0.9496 gn 8.076
+[STAGE46] EPOCH MV_DROP seed 42 fold 1 {'epoch': 2, 'train_loss': 0.7004244356699612, 'val_sel_macro_f1': 0.573708217544291, 'val_sel_deny_f1': 0.21052631578947367, 'val_sel_support_f1': 0.5751633986928104, 'skipped_batches_total': 0, 'seconds': 108.6}
+[STAGE46] STEP MV_DROP 42 ep 3 step 0 loss 0.4029 gn 4.046
+[STAGE46] STEP MV_DROP 42 ep 3 step 100 loss 1.2054 gn 10.407
+[STAGE46] STEP MV_DROP 42 ep 3 step 200 loss 0.6224 gn 6.453
+[STAGE46] EPOCH MV_DROP seed 42 fold 1 {'epoch': 3, 'train_loss': 0.593139754905217, 'val_sel_macro_f1': 0.5460317410139257, 'val_sel_deny_f1': 0.21621621621621623, 'val_sel_support_f1': 0.5899280575539568, 'skipped_batches_total': 0, 'seconds': 108.6}
+[STAGE46] STEP MV_DROP 42 ep 4 step 0 loss 0.3068 gn 4.898
+[STAGE46] STEP MV_DROP 42 ep 4 step 100 loss 0.5622 gn 7.313
+[STAGE46] STEP MV_DROP 42 ep 4 step 200 loss 0.2245 gn 5.584
+[STAGE46] EPOCH MV_DROP seed 42 fold 1 {'epoch': 4, 'train_loss': 0.5143223844360614, 'val_sel_macro_f1': 0.570648153295231, 'val_sel_deny_f1': 0.23255813953488372, 'val_sel_support_f1': 0.5695364238410596, 'skipped_batches_total': 0, 'seconds': 109.8}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed42_fold1 8.2 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.11it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 711.63it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_CCR 42 loss 1.2954
+[STAGE46] STEP MV_CCR 42 ep 1 step 0 loss 1.2954 gn 23.366
+[STAGE46] STEP MV_CCR 42 ep 1 step 100 loss 0.7402 gn 5.103
+[STAGE46] STEP MV_CCR 42 ep 1 step 200 loss 0.7565 gn 3.273
+[STAGE46] EPOCH MV_CCR seed 42 fold 1 {'epoch': 1, 'train_loss': 0.9036308431970901, 'val_sel_macro_f1': 0.4328620671179297, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5616438356164384, 'skipped_batches_total': 0, 'seconds': 178.8}
+[STAGE46] STEP MV_CCR 42 ep 2 step 0 loss 0.582 gn 3.254
+[STAGE46] STEP MV_CCR 42 ep 2 step 100 loss 0.3999 gn 5.406
+[STAGE46] STEP MV_CCR 42 ep 2 step 200 loss 0.8343 gn 4.697
+[STAGE46] EPOCH MV_CCR seed 42 fold 1 {'epoch': 2, 'train_loss': 0.7093656872925551, 'val_sel_macro_f1': 0.5573472985298599, 'val_sel_deny_f1': 0.20512820512820512, 'val_sel_support_f1': 0.5562913907284768, 'skipped_batches_total': 0, 'seconds': 175.7}
+[STAGE46] STEP MV_CCR 42 ep 3 step 0 loss 0.4592 gn 4.534
+[STAGE46] STEP MV_CCR 42 ep 3 step 100 loss 1.005 gn 7.74
+[STAGE46] STEP MV_CCR 42 ep 3 step 200 loss 0.5441 gn 5.185
+[STAGE46] EPOCH MV_CCR seed 42 fold 1 {'epoch': 3, 'train_loss': 0.5939097177723179, 'val_sel_macro_f1': 0.5515978932197321, 'val_sel_deny_f1': 0.21621621621621623, 'val_sel_support_f1': 0.5633802816901409, 'skipped_batches_total': 0, 'seconds': 177.6}
+[STAGE46] STEP MV_CCR 42 ep 4 step 0 loss 0.2818 gn 4.59
+[STAGE46] STEP MV_CCR 42 ep 4 step 100 loss 0.5583 gn 5.973
+[STAGE46] STEP MV_CCR 42 ep 4 step 200 loss 0.3152 gn 7.384
+[STAGE46] EPOCH MV_CCR seed 42 fold 1 {'epoch': 4, 'train_loss': 0.5037186122026996, 'val_sel_macro_f1': 0.6100094588928475, 'val_sel_deny_f1': 0.35555555555555557, 'val_sel_support_f1': 0.5594405594405595, 'skipped_batches_total': 0, 'seconds': 179.2}
+[STAGE46] RUN_DONE gpu0 MV_CCR_seed42_fold1 12.8 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.68it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 747.10it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 42 loss 1.2224
+[STAGE46] STEP REL_ONTO 42 ep 1 step 0 loss 1.2224 gn 21.616
+[STAGE46] STEP REL_ONTO 42 ep 1 step 100 loss 0.5013 gn 3.366
+[STAGE46] EPOCH REL_ONTO seed 42 fold 1 {'epoch': 1, 'train_loss': 0.7628807076583795, 'val_sel_macro_f1': 0.25754771102636487, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.13114754098360656, 'skipped_batches_total': 0, 'seconds': 92.0}
+[STAGE46] STEP REL_ONTO 42 ep 2 step 0 loss 0.6127 gn 4.14
+[STAGE46] STEP REL_ONTO 42 ep 2 step 100 loss 0.1944 gn 4.69
+[STAGE46] EPOCH REL_ONTO seed 42 fold 1 {'epoch': 2, 'train_loss': 0.5943218939454178, 'val_sel_macro_f1': 0.4191383597666878, 'val_sel_deny_f1': 0.07692307692307693, 'val_sel_support_f1': 0.12698412698412698, 'skipped_batches_total': 0, 'seconds': 92.3}
+[STAGE46] STEP REL_ONTO 42 ep 3 step 0 loss 0.3462 gn 3.473
+[STAGE46] STEP REL_ONTO 42 ep 3 step 100 loss 0.4715 gn 5.243
+[STAGE46] EPOCH REL_ONTO seed 42 fold 1 {'epoch': 3, 'train_loss': 0.48547094602321017, 'val_sel_macro_f1': 0.47963090690435767, 'val_sel_deny_f1': 0.3225806451612903, 'val_sel_support_f1': 0.09375, 'skipped_batches_total': 0, 'seconds': 91.7}
+[STAGE46] STEP REL_ONTO 42 ep 4 step 0 loss 0.1779 gn 4.053
+[STAGE46] STEP REL_ONTO 42 ep 4 step 100 loss 0.4203 gn 6.634
+[STAGE46] EPOCH REL_ONTO seed 42 fold 1 {'epoch': 4, 'train_loss': 0.37348975241184235, 'val_sel_macro_f1': 0.49232572674581554, 'val_sel_deny_f1': 0.35294117647058826, 'val_sel_support_f1': 0.15, 'skipped_batches_total': 0, 'seconds': 93.3}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed42_fold1 6.7 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.77it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 690.31it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 42 loss 1.3441
+[STAGE46] STEP REPLY_CE 42 ep 1 step 0 loss 1.3441 gn 12.749
+[STAGE46] STEP REPLY_CE 42 ep 1 step 100 loss 1.3671 gn 8.157
+[STAGE46] STEP REPLY_CE 42 ep 1 step 200 loss 0.6314 gn 8.366
+[STAGE46] EPOCH REPLY_CE seed 42 fold 2 {'epoch': 1, 'train_loss': 0.8573609895452305, 'val_sel_macro_f1': 0.5189002079002079, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.544, 'skipped_batches_total': 0, 'seconds': 92.1}
+[STAGE46] STEP REPLY_CE 42 ep 2 step 0 loss 0.6405 gn 4.254
+[STAGE46] STEP REPLY_CE 42 ep 2 step 100 loss 0.5709 gn 4.622
+[STAGE46] STEP REPLY_CE 42 ep 2 step 200 loss 0.4327 gn 5.354
+[STAGE46] EPOCH REPLY_CE seed 42 fold 2 {'epoch': 2, 'train_loss': 0.6578549435707154, 'val_sel_macro_f1': 0.575450777728861, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5982905982905983, 'skipped_batches_total': 0, 'seconds': 94.0}
+[STAGE46] STEP REPLY_CE 42 ep 3 step 0 loss 0.718 gn 8.224
+[STAGE46] STEP REPLY_CE 42 ep 3 step 100 loss 0.6799 gn 7.622
+[STAGE46] STEP REPLY_CE 42 ep 3 step 200 loss 0.5802 gn 9.76
+[STAGE46] EPOCH REPLY_CE seed 42 fold 2 {'epoch': 3, 'train_loss': 0.5072811340430269, 'val_sel_macro_f1': 0.4975356788096251, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5517241379310345, 'skipped_batches_total': 0, 'seconds': 92.4}
+[STAGE46] STEP REPLY_CE 42 ep 4 step 0 loss 0.3921 gn 6.527
+[STAGE46] STEP REPLY_CE 42 ep 4 step 100 loss 0.5292 gn 16.128
+[STAGE46] STEP REPLY_CE 42 ep 4 step 200 loss 0.2241 gn 3.014
+[STAGE46] EPOCH REPLY_CE seed 42 fold 2 {'epoch': 4, 'train_loss': 0.3827451028757625, 'val_sel_macro_f1': 0.5762347256846856, 'val_sel_deny_f1': 0.08695652173913043, 'val_sel_support_f1': 0.5692307692307692, 'skipped_batches_total': 0, 'seconds': 93.5}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed42_fold2 6.6 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.51it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 726.64it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS PAIR_CE 42 loss 1.3569
+[STAGE46] STEP PAIR_CE 42 ep 1 step 0 loss 1.3569 gn 11.131
+[STAGE46] STEP PAIR_CE 42 ep 1 step 100 loss 1.3332 gn 8.26
+[STAGE46] STEP PAIR_CE 42 ep 1 step 200 loss 0.6244 gn 5.688
+[STAGE46] EPOCH PAIR_CE seed 42 fold 2 {'epoch': 1, 'train_loss': 0.8257773455094408, 'val_sel_macro_f1': 0.31888849534075814, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.4044943820224719, 'skipped_batches_total': 0, 'seconds': 125.4}
+[STAGE46] STEP PAIR_CE 42 ep 2 step 0 loss 0.7896 gn 5.647
+[STAGE46] STEP PAIR_CE 42 ep 2 step 100 loss 0.6101 gn 5.306
+[STAGE46] STEP PAIR_CE 42 ep 2 step 200 loss 0.48 gn 2.77
+[STAGE46] EPOCH PAIR_CE seed 42 fold 2 {'epoch': 2, 'train_loss': 0.6913089252042549, 'val_sel_macro_f1': 0.5245440796224532, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5486725663716814, 'skipped_batches_total': 0, 'seconds': 126.6}
+[STAGE46] STEP PAIR_CE 42 ep 3 step 0 loss 0.8382 gn 7.845
+[STAGE46] STEP PAIR_CE 42 ep 3 step 100 loss 0.9188 gn 8.462
+[STAGE46] STEP PAIR_CE 42 ep 3 step 200 loss 0.8563 gn 7.443
+[STAGE46] EPOCH PAIR_CE seed 42 fold 2 {'epoch': 3, 'train_loss': 0.5834629572927952, 'val_sel_macro_f1': 0.525016018261313, 'val_sel_deny_f1': 0.19047619047619047, 'val_sel_support_f1': 0.559322033898305, 'skipped_batches_total': 0, 'seconds': 126.2}
+[STAGE46] STEP PAIR_CE 42 ep 4 step 0 loss 0.3396 gn 4.088
+[STAGE46] STEP PAIR_CE 42 ep 4 step 100 loss 0.5278 gn 7.082
+[STAGE46] STEP PAIR_CE 42 ep 4 step 200 loss 0.478 gn 5.247
+[STAGE46] EPOCH PAIR_CE seed 42 fold 2 {'epoch': 4, 'train_loss': 0.4780303241547059, 'val_sel_macro_f1': 0.5821088794926004, 'val_sel_deny_f1': 0.25, 'val_sel_support_f1': 0.5454545454545454, 'skipped_batches_total': 0, 'seconds': 126.7}
+[STAGE46] RUN_DONE gpu0 PAIR_CE_seed42_fold2 9.1 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.30it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 650.72it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 42 loss 1.3131
+[STAGE46] STEP MV_DROP 42 ep 1 step 0 loss 1.3414 gn 10.261
+[STAGE46] STEP MV_DROP 42 ep 1 step 100 loss 1.365 gn 7.653
+[STAGE46] STEP MV_DROP 42 ep 1 step 200 loss 0.6365 gn 5.525
+[STAGE46] EPOCH MV_DROP seed 42 fold 2 {'epoch': 1, 'train_loss': 0.860407359622143, 'val_sel_macro_f1': 0.47276242173005567, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.46938775510204084, 'skipped_batches_total': 0, 'seconds': 120.6}
+[STAGE46] STEP MV_DROP 42 ep 2 step 0 loss 0.7294 gn 5.372
+[STAGE46] STEP MV_DROP 42 ep 2 step 100 loss 0.6709 gn 4.276
+[STAGE46] STEP MV_DROP 42 ep 2 step 200 loss 0.5154 gn 4.138
+[STAGE46] EPOCH MV_DROP seed 42 fold 2 {'epoch': 2, 'train_loss': 0.717155792095043, 'val_sel_macro_f1': 0.5396068629266185, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5454545454545454, 'skipped_batches_total': 0, 'seconds': 122.5}
+[STAGE46] STEP MV_DROP 42 ep 3 step 0 loss 0.7063 gn 6.12
+[STAGE46] STEP MV_DROP 42 ep 3 step 100 loss 0.851 gn 8.563
+[STAGE46] STEP MV_DROP 42 ep 3 step 200 loss 0.7108 gn 6.288
+[STAGE46] EPOCH MV_DROP seed 42 fold 2 {'epoch': 3, 'train_loss': 0.6046713423673753, 'val_sel_macro_f1': 0.5097457177175686, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5607476635514018, 'skipped_batches_total': 0, 'seconds': 120.1}
+[STAGE46] STEP MV_DROP 42 ep 4 step 0 loss 0.2769 gn 4.354
+[STAGE46] STEP MV_DROP 42 ep 4 step 100 loss 0.6033 gn 8.68
+[STAGE46] STEP MV_DROP 42 ep 4 step 200 loss 0.3747 gn 5.865
+[STAGE46] EPOCH MV_DROP seed 42 fold 2 {'epoch': 4, 'train_loss': 0.516347595628489, 'val_sel_macro_f1': 0.5725153182804439, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5688073394495413, 'skipped_batches_total': 0, 'seconds': 121.2}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed42_fold2 8.9 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.14it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 704.56it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_CCR 42 loss 1.3816
+[STAGE46] STEP MV_CCR 42 ep 1 step 0 loss 1.3816 gn 11.496
+[STAGE46] STEP MV_CCR 42 ep 1 step 100 loss 1.4271 gn 6.315
+[STAGE46] STEP MV_CCR 42 ep 1 step 200 loss 0.6114 gn 3.957
+[STAGE46] EPOCH MV_CCR seed 42 fold 2 {'epoch': 1, 'train_loss': 0.8876857623733856, 'val_sel_macro_f1': 0.34330405129915864, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5490196078431373, 'skipped_batches_total': 0, 'seconds': 205.1}
+[STAGE46] STEP MV_CCR 42 ep 2 step 0 loss 0.7622 gn 3.67
+[STAGE46] STEP MV_CCR 42 ep 2 step 100 loss 0.5979 gn 3.24
+[STAGE46] STEP MV_CCR 42 ep 2 step 200 loss 0.558 gn 2.85
+[STAGE46] EPOCH MV_CCR seed 42 fold 2 {'epoch': 2, 'train_loss': 0.7240644342921398, 'val_sel_macro_f1': 0.5200463598901099, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.43956043956043955, 'skipped_batches_total': 0, 'seconds': 208.0}
+[STAGE46] STEP MV_CCR 42 ep 3 step 0 loss 0.6991 gn 4.907
+[STAGE46] STEP MV_CCR 42 ep 3 step 100 loss 0.9763 gn 7.545
+[STAGE46] STEP MV_CCR 42 ep 3 step 200 loss 0.6774 gn 5.143
+[STAGE46] EPOCH MV_CCR seed 42 fold 2 {'epoch': 3, 'train_loss': 0.6084779156716885, 'val_sel_macro_f1': 0.5183408960517394, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5714285714285714, 'skipped_batches_total': 0, 'seconds': 205.9}
+[STAGE46] STEP MV_CCR 42 ep 4 step 0 loss 0.3284 gn 3.579
+[STAGE46] STEP MV_CCR 42 ep 4 step 100 loss 0.632 gn 6.881
+[STAGE46] STEP MV_CCR 42 ep 4 step 200 loss 0.3028 gn 4.161
+[STAGE46] EPOCH MV_CCR seed 42 fold 2 {'epoch': 4, 'train_loss': 0.5147034545187597, 'val_sel_macro_f1': 0.5500135766264798, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5370370370370371, 'skipped_batches_total': 0, 'seconds': 207.1}
+[STAGE46] RUN_DONE gpu0 MV_CCR_seed42_fold2 14.6 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.68it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 666.78it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS PAIR_CE 123 loss 2.2491
+[STAGE46] STEP PAIR_CE 123 ep 1 step 0 loss 2.2491 gn 22.112
+[STAGE46] STEP PAIR_CE 123 ep 1 step 100 loss 0.9419 gn 3.504
+[STAGE46] STEP PAIR_CE 123 ep 1 step 200 loss 0.4821 gn 5.706
+[STAGE46] EPOCH PAIR_CE seed 123 fold 0 {'epoch': 1, 'train_loss': 0.9777220244280957, 'val_sel_macro_f1': 0.35563331961026484, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5714285714285714, 'skipped_batches_total': 0, 'seconds': 115.8}
+[STAGE46] STEP PAIR_CE 123 ep 2 step 0 loss 1.0446 gn 3.938
+[STAGE46] STEP PAIR_CE 123 ep 2 step 100 loss 0.9385 gn 4.836
+[STAGE46] STEP PAIR_CE 123 ep 2 step 200 loss 0.664 gn 4.27
+[STAGE46] EPOCH PAIR_CE seed 123 fold 0 {'epoch': 2, 'train_loss': 0.7376323597874619, 'val_sel_macro_f1': 0.514137858892157, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5903614457831325, 'skipped_batches_total': 0, 'seconds': 116.0}
+[STAGE46] STEP PAIR_CE 123 ep 3 step 0 loss 0.9367 gn 4.289
+[STAGE46] STEP PAIR_CE 123 ep 3 step 100 loss 0.8211 gn 13.435
+[STAGE46] STEP PAIR_CE 123 ep 3 step 200 loss 0.5088 gn 4.778
+[STAGE46] EPOCH PAIR_CE seed 123 fold 0 {'epoch': 3, 'train_loss': 0.6086517370841353, 'val_sel_macro_f1': 0.5297093710647833, 'val_sel_deny_f1': 0.04081632653061224, 'val_sel_support_f1': 0.5935483870967742, 'skipped_batches_total': 0, 'seconds': 116.0}
+[STAGE46] STEP PAIR_CE 123 ep 4 step 0 loss 0.3718 gn 5.441
+[STAGE46] STEP PAIR_CE 123 ep 4 step 100 loss 0.8296 gn 10.461
+[STAGE46] STEP PAIR_CE 123 ep 4 step 200 loss 0.4517 gn 6.033
+[STAGE46] EPOCH PAIR_CE seed 123 fold 0 {'epoch': 4, 'train_loss': 0.47910359912160516, 'val_sel_macro_f1': 0.544140184710912, 'val_sel_deny_f1': 0.11594202898550725, 'val_sel_support_f1': 0.5875, 'skipped_batches_total': 0, 'seconds': 114.4}
+[STAGE46] RUN_DONE gpu0 PAIR_CE_seed123_fold0 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.81it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 756.93it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_CCR 123 loss 2.3121
+[STAGE46] STEP MV_CCR 123 ep 1 step 0 loss 2.3121 gn 22.708
+[STAGE46] STEP MV_CCR 123 ep 1 step 100 loss 0.9334 gn 3.051
+[STAGE46] STEP MV_CCR 123 ep 1 step 200 loss 0.5499 gn 4.4
+[STAGE46] EPOCH MV_CCR seed 123 fold 0 {'epoch': 1, 'train_loss': 1.0215186365848579, 'val_sel_macro_f1': 0.5115131568938058, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5675675675675675, 'skipped_batches_total': 0, 'seconds': 173.6}
+[STAGE46] STEP MV_CCR 123 ep 2 step 0 loss 0.9817 gn 4.135
+[STAGE46] STEP MV_CCR 123 ep 2 step 100 loss 0.8896 gn 4.918
+[STAGE46] STEP MV_CCR 123 ep 2 step 200 loss 0.7374 gn 4.289
+[STAGE46] EPOCH MV_CCR seed 123 fold 0 {'epoch': 2, 'train_loss': 0.7551864117096012, 'val_sel_macro_f1': 0.47927165393540416, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.573170731707317, 'skipped_batches_total': 0, 'seconds': 174.1}
+[STAGE46] STEP MV_CCR 123 ep 3 step 0 loss 1.0511 gn 5.833
+[STAGE46] STEP MV_CCR 123 ep 3 step 100 loss 0.8762 gn 6.675
+[STAGE46] STEP MV_CCR 123 ep 3 step 200 loss 0.6082 gn 6.717
+[STAGE46] EPOCH MV_CCR seed 123 fold 0 {'epoch': 3, 'train_loss': 0.6367803652217423, 'val_sel_macro_f1': 0.5149275110762286, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5562913907284768, 'skipped_batches_total': 0, 'seconds': 174.5}
+[STAGE46] STEP MV_CCR 123 ep 4 step 0 loss 0.388 gn 4.715
+[STAGE46] STEP MV_CCR 123 ep 4 step 100 loss 0.9006 gn 9.93
+[STAGE46] STEP MV_CCR 123 ep 4 step 200 loss 0.4645 gn 5.426
+[STAGE46] EPOCH MV_CCR seed 123 fold 0 {'epoch': 4, 'train_loss': 0.5188948096716461, 'val_sel_macro_f1': 0.5283687924364295, 'val_sel_deny_f1': 0.06779661016949153, 'val_sel_support_f1': 0.5562913907284768, 'skipped_batches_total': 0, 'seconds': 171.3}
+[STAGE46] RUN_DONE gpu0 MV_CCR_seed123_fold0 12.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.30it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 662.82it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 123 loss 2.1776
+[STAGE46] STEP MV_DROP 123 ep 1 step 0 loss 2.1447 gn 20.833
+[STAGE46] STEP MV_DROP 123 ep 1 step 100 loss 0.6615 gn 4.251
+[STAGE46] STEP MV_DROP 123 ep 1 step 200 loss 0.8635 gn 4.508
+[STAGE46] EPOCH MV_DROP seed 123 fold 1 {'epoch': 1, 'train_loss': 0.9602929923845374, 'val_sel_macro_f1': 0.5081073896863371, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5555555555555556, 'skipped_batches_total': 0, 'seconds': 109.7}
+[STAGE46] STEP MV_DROP 123 ep 2 step 0 loss 0.4726 gn 4.187
+[STAGE46] STEP MV_DROP 123 ep 2 step 100 loss 0.9303 gn 12.649
+[STAGE46] STEP MV_DROP 123 ep 2 step 200 loss 0.3703 gn 4.92
+[STAGE46] EPOCH MV_DROP seed 123 fold 1 {'epoch': 2, 'train_loss': 0.6847319682151223, 'val_sel_macro_f1': 0.5293811936630164, 'val_sel_deny_f1': 0.058823529411764705, 'val_sel_support_f1': 0.5822784810126582, 'skipped_batches_total': 0, 'seconds': 110.9}
+[STAGE46] STEP MV_DROP 123 ep 3 step 0 loss 0.3241 gn 3.42
+[STAGE46] STEP MV_DROP 123 ep 3 step 100 loss 0.674 gn 7.583
+[STAGE46] STEP MV_DROP 123 ep 3 step 200 loss 0.631 gn 5.315
+[STAGE46] EPOCH MV_DROP seed 123 fold 1 {'epoch': 3, 'train_loss': 0.5826335222536815, 'val_sel_macro_f1': 0.5921998711798226, 'val_sel_deny_f1': 0.3076923076923077, 'val_sel_support_f1': 0.5590062111801242, 'skipped_batches_total': 0, 'seconds': 109.1}
+[STAGE46] STEP MV_DROP 123 ep 4 step 0 loss 0.4101 gn 4.636
+[STAGE46] STEP MV_DROP 123 ep 4 step 100 loss 1.1527 gn 12.585
+[STAGE46] STEP MV_DROP 123 ep 4 step 200 loss 0.5118 gn 6.192
+[STAGE46] EPOCH MV_DROP seed 123 fold 1 {'epoch': 4, 'train_loss': 0.4873945003978296, 'val_sel_macro_f1': 0.5714722243421562, 'val_sel_deny_f1': 0.24390243902439024, 'val_sel_support_f1': 0.547945205479452, 'skipped_batches_total': 0, 'seconds': 108.2}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed123_fold1 8.2 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19,  9.81it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 630.97it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 123 loss 2.4038
+[STAGE46] STEP REL_ONTO 123 ep 1 step 0 loss 2.4038 gn 26.204
+[STAGE46] STEP REL_ONTO 123 ep 1 step 100 loss 0.6725 gn 3.185
+[STAGE46] EPOCH REL_ONTO seed 123 fold 1 {'epoch': 1, 'train_loss': 0.8799862522896522, 'val_sel_macro_f1': 0.2984666656296665, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.2682926829268293, 'skipped_batches_total': 0, 'seconds': 91.0}
+[STAGE46] STEP REL_ONTO 123 ep 2 step 0 loss 0.3782 gn 3.912
+[STAGE46] STEP REL_ONTO 123 ep 2 step 100 loss 0.5936 gn 3.191
+[STAGE46] EPOCH REL_ONTO seed 123 fold 1 {'epoch': 2, 'train_loss': 0.5889125529859887, 'val_sel_macro_f1': 0.41248412050269956, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.19444444444444445, 'skipped_batches_total': 0, 'seconds': 92.2}
+[STAGE46] STEP REL_ONTO 123 ep 3 step 0 loss 0.4692 gn 3.963
+[STAGE46] STEP REL_ONTO 123 ep 3 step 100 loss 0.231 gn 3.716
+[STAGE46] EPOCH REL_ONTO seed 123 fold 1 {'epoch': 3, 'train_loss': 0.48991150486338986, 'val_sel_macro_f1': 0.5517633757040916, 'val_sel_deny_f1': 0.30303030303030304, 'val_sel_support_f1': 0.3434343434343434, 'skipped_batches_total': 0, 'seconds': 90.8}
+[STAGE46] STEP REL_ONTO 123 ep 4 step 0 loss 0.4229 gn 5.345
+[STAGE46] STEP REL_ONTO 123 ep 4 step 100 loss 0.179 gn 4.214
+[STAGE46] EPOCH REL_ONTO seed 123 fold 1 {'epoch': 4, 'train_loss': 0.3800024828094928, 'val_sel_macro_f1': 0.5233401450171636, 'val_sel_deny_f1': 0.30303030303030304, 'val_sel_support_f1': 0.2653061224489796, 'skipped_batches_total': 0, 'seconds': 91.5}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed123_fold1 6.6 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19,  9.86it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 634.43it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 123 loss 2.7011
+[STAGE46] STEP REPLY_CE 123 ep 1 step 0 loss 2.7011 gn 29.185
+[STAGE46] STEP REPLY_CE 123 ep 1 step 100 loss 0.3581 gn 2.922
+[STAGE46] STEP REPLY_CE 123 ep 1 step 200 loss 0.5351 gn 3.448
+[STAGE46] EPOCH REPLY_CE seed 123 fold 2 {'epoch': 1, 'train_loss': 0.9519693865268318, 'val_sel_macro_f1': 0.5413071557737019, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.4897959183673469, 'skipped_batches_total': 0, 'seconds': 92.0}
+[STAGE46] STEP REPLY_CE 123 ep 2 step 0 loss 0.4094 gn 3.106
+[STAGE46] STEP REPLY_CE 123 ep 2 step 100 loss 0.4723 gn 5.972
+[STAGE46] STEP REPLY_CE 123 ep 2 step 200 loss 0.6717 gn 7.103
+[STAGE46] EPOCH REPLY_CE seed 123 fold 2 {'epoch': 2, 'train_loss': 0.6660125650189541, 'val_sel_macro_f1': 0.55714614388597, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5882352941176471, 'skipped_batches_total': 0, 'seconds': 91.2}
+[STAGE46] STEP REPLY_CE 123 ep 3 step 0 loss 0.3281 gn 4.251
+[STAGE46] STEP REPLY_CE 123 ep 3 step 100 loss 0.7374 gn 7.687
+[STAGE46] STEP REPLY_CE 123 ep 3 step 200 loss 0.8079 gn 8.984
+[STAGE46] EPOCH REPLY_CE seed 123 fold 2 {'epoch': 3, 'train_loss': 0.5355865727696154, 'val_sel_macro_f1': 0.622510498247794, 'val_sel_deny_f1': 0.2222222222222222, 'val_sel_support_f1': 0.5765765765765766, 'skipped_batches_total': 0, 'seconds': 94.3}
+[STAGE46] STEP REPLY_CE 123 ep 4 step 0 loss 0.276 gn 4.271
+[STAGE46] STEP REPLY_CE 123 ep 4 step 100 loss 0.2175 gn 5.381
+[STAGE46] STEP REPLY_CE 123 ep 4 step 200 loss 0.0929 gn 3.496
+[STAGE46] EPOCH REPLY_CE seed 123 fold 2 {'epoch': 4, 'train_loss': 0.3921830129499237, 'val_sel_macro_f1': 0.5978052326524784, 'val_sel_deny_f1': 0.11764705882352941, 'val_sel_support_f1': 0.6140350877192983, 'skipped_batches_total': 0, 'seconds': 91.7}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed123_fold2 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.79it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 753.78it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 123 loss 2.5111
+[STAGE46] STEP MV_DROP 123 ep 1 step 0 loss 2.5365 gn 27.23
+[STAGE46] STEP MV_DROP 123 ep 1 step 100 loss 0.3616 gn 2.401
+[STAGE46] STEP MV_DROP 123 ep 1 step 200 loss 1.0197 gn 12.805
+[STAGE46] EPOCH MV_DROP seed 123 fold 2 {'epoch': 1, 'train_loss': 0.9710159042367229, 'val_sel_macro_f1': 0.38552372567339865, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.47191011235955055, 'skipped_batches_total': 0, 'seconds': 122.3}
+[STAGE46] STEP MV_DROP 123 ep 2 step 0 loss 0.5405 gn 3.808
+[STAGE46] STEP MV_DROP 123 ep 2 step 100 loss 0.3724 gn 2.889
+[STAGE46] STEP MV_DROP 123 ep 2 step 200 loss 0.8639 gn 8.067
+[STAGE46] EPOCH MV_DROP seed 123 fold 2 {'epoch': 2, 'train_loss': 0.7064236423207654, 'val_sel_macro_f1': 0.5385242578097454, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5833333333333334, 'skipped_batches_total': 0, 'seconds': 120.6}
+[STAGE46] STEP MV_DROP 123 ep 3 step 0 loss 0.405 gn 4.274
+[STAGE46] STEP MV_DROP 123 ep 3 step 100 loss 0.7139 gn 8.081
+[STAGE46] STEP MV_DROP 123 ep 3 step 200 loss 0.9595 gn 8.111
+[STAGE46] EPOCH MV_DROP seed 123 fold 2 {'epoch': 3, 'train_loss': 0.6131296773199681, 'val_sel_macro_f1': 0.5887770903417889, 'val_sel_deny_f1': 0.13333333333333333, 'val_sel_support_f1': 0.5321100917431193, 'skipped_batches_total': 0, 'seconds': 121.3}
+[STAGE46] STEP MV_DROP 123 ep 4 step 0 loss 0.3569 gn 4.122
+[STAGE46] STEP MV_DROP 123 ep 4 step 100 loss 0.4493 gn 8.812
+[STAGE46] STEP MV_DROP 123 ep 4 step 200 loss 0.0737 gn 2.609
+[STAGE46] EPOCH MV_DROP seed 123 fold 2 {'epoch': 4, 'train_loss': 0.5031566619183179, 'val_sel_macro_f1': 0.6011293054771315, 'val_sel_deny_f1': 0.14285714285714285, 'val_sel_support_f1': 0.5739130434782609, 'skipped_batches_total': 0, 'seconds': 121.5}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed123_fold2 8.9 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 12.17it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 777.87it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 123 loss 2.5692
+[STAGE46] STEP REL_ONTO 123 ep 1 step 0 loss 2.5692 gn 28.523
+[STAGE46] STEP REL_ONTO 123 ep 1 step 100 loss 0.3454 gn 3.486
+[STAGE46] EPOCH REL_ONTO seed 123 fold 2 {'epoch': 1, 'train_loss': 0.8518452855126227, 'val_sel_macro_f1': 0.30389951256092984, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.38095238095238093, 'skipped_batches_total': 0, 'seconds': 108.2}
+[STAGE46] STEP REL_ONTO 123 ep 2 step 0 loss 1.1598 gn 7.726
+[STAGE46] STEP REL_ONTO 123 ep 2 step 100 loss 0.4849 gn 4.116
+[STAGE46] EPOCH REL_ONTO seed 123 fold 2 {'epoch': 2, 'train_loss': 0.5872116859403916, 'val_sel_macro_f1': 0.5027108206683405, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.4594594594594595, 'skipped_batches_total': 0, 'seconds': 106.7}
+[STAGE46] STEP REL_ONTO 123 ep 3 step 0 loss 0.3903 gn 3.075
+[STAGE46] STEP REL_ONTO 123 ep 3 step 100 loss 0.674 gn 5.923
+[STAGE46] EPOCH REL_ONTO seed 123 fold 2 {'epoch': 3, 'train_loss': 0.4750221628367592, 'val_sel_macro_f1': 0.5408914422335949, 'val_sel_deny_f1': 0.11764705882352941, 'val_sel_support_f1': 0.5, 'skipped_batches_total': 0, 'seconds': 107.6}
+[STAGE46] STEP REL_ONTO 123 ep 4 step 0 loss 0.4805 gn 4.966
+[STAGE46] STEP REL_ONTO 123 ep 4 step 100 loss 0.2146 gn 5.742
+[STAGE46] EPOCH REL_ONTO seed 123 fold 2 {'epoch': 4, 'train_loss': 0.3651218239623339, 'val_sel_macro_f1': 0.5352121808908659, 'val_sel_deny_f1': 0.16666666666666666, 'val_sel_support_f1': 0.47619047619047616, 'skipped_batches_total': 0, 'seconds': 107.9}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed123_fold2 7.7 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.72it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 740.01it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 2024 loss 1.5348
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 0 loss 1.5348 gn 20.998
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 100 loss 0.9408 gn 4.042
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 200 loss 0.566 gn 9.168
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 0 {'epoch': 1, 'train_loss': 0.8900827263000507, 'val_sel_macro_f1': 0.48103570253372824, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.48, 'skipped_batches_total': 0, 'seconds': 69.6}
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 0 loss 0.3499 gn 6.314
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 100 loss 0.5986 gn 5.155
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 200 loss 0.6197 gn 4.437
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 0 {'epoch': 2, 'train_loss': 0.6921305682348169, 'val_sel_macro_f1': 0.5348553551970192, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5655172413793104, 'skipped_batches_total': 0, 'seconds': 70.2}
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 0 loss 0.6863 gn 4.408
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 100 loss 0.9107 gn 5.754
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 200 loss 0.5512 gn 10.557
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 0 {'epoch': 3, 'train_loss': 0.562199176221654, 'val_sel_macro_f1': 0.572003220377185, 'val_sel_deny_f1': 0.20408163265306123, 'val_sel_support_f1': 0.5408163265306123, 'skipped_batches_total': 0, 'seconds': 70.7}
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 0 loss 0.3343 gn 5.955
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 100 loss 0.4109 gn 7.437
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 200 loss 0.3453 gn 8.257
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 0 {'epoch': 4, 'train_loss': 0.4284053243840662, 'val_sel_macro_f1': 0.5770046777758209, 'val_sel_deny_f1': 0.18666666666666668, 'val_sel_support_f1': 0.5751633986928104, 'skipped_batches_total': 0, 'seconds': 70.7}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed2024_fold0 5.1 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.55it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 739.57it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 2024 loss 1.4926
+[STAGE46] STEP MV_DROP 2024 ep 1 step 0 loss 1.4714 gn 19.607
+[STAGE46] STEP MV_DROP 2024 ep 1 step 100 loss 1.0227 gn 2.965
+[STAGE46] STEP MV_DROP 2024 ep 1 step 200 loss 0.6162 gn 3.546
+[STAGE46] EPOCH MV_DROP seed 2024 fold 0 {'epoch': 1, 'train_loss': 0.9180385428638274, 'val_sel_macro_f1': 0.41086933187792785, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.528, 'skipped_batches_total': 0, 'seconds': 110.7}
+[STAGE46] STEP MV_DROP 2024 ep 2 step 0 loss 0.4625 gn 5.435
+[STAGE46] STEP MV_DROP 2024 ep 2 step 100 loss 0.6297 gn 5.014
+[STAGE46] STEP MV_DROP 2024 ep 2 step 200 loss 0.6221 gn 3.938
+[STAGE46] EPOCH MV_DROP seed 2024 fold 0 {'epoch': 2, 'train_loss': 0.7522090542431615, 'val_sel_macro_f1': 0.5163392340497525, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5774647887323944, 'skipped_batches_total': 0, 'seconds': 110.8}
+[STAGE46] STEP MV_DROP 2024 ep 3 step 0 loss 0.7021 gn 4.242
+[STAGE46] STEP MV_DROP 2024 ep 3 step 100 loss 0.795 gn 4.404
+[STAGE46] STEP MV_DROP 2024 ep 3 step 200 loss 0.3795 gn 5.573
+[STAGE46] EPOCH MV_DROP seed 2024 fold 0 {'epoch': 3, 'train_loss': 0.6412461233743723, 'val_sel_macro_f1': 0.5713418456750959, 'val_sel_deny_f1': 0.125, 'val_sel_support_f1': 0.5988700564971752, 'skipped_batches_total': 0, 'seconds': 110.3}
+[STAGE46] STEP MV_DROP 2024 ep 4 step 0 loss 0.515 gn 6.069
+[STAGE46] STEP MV_DROP 2024 ep 4 step 100 loss 0.5271 gn 5.911
+[STAGE46] STEP MV_DROP 2024 ep 4 step 200 loss 0.4623 gn 6.851
+[STAGE46] EPOCH MV_DROP seed 2024 fold 0 {'epoch': 4, 'train_loss': 0.5313480026876005, 'val_sel_macro_f1': 0.5759145577029218, 'val_sel_deny_f1': 0.13793103448275862, 'val_sel_support_f1': 0.5972222222222222, 'skipped_batches_total': 0, 'seconds': 110.8}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed2024_fold0 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.32it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 725.19it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 2024 loss 1.4959
+[STAGE46] STEP REL_ONTO 2024 ep 1 step 0 loss 1.4959 gn 18.12
+[STAGE46] STEP REL_ONTO 2024 ep 1 step 100 loss 0.5767 gn 4.242
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 0 {'epoch': 1, 'train_loss': 0.7972680950618308, 'val_sel_macro_f1': 0.2907677177454054, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.26666666666666666, 'skipped_batches_total': 0, 'seconds': 89.1}
+[STAGE46] STEP REL_ONTO 2024 ep 2 step 0 loss 0.71 gn 4.137
+[STAGE46] STEP REL_ONTO 2024 ep 2 step 100 loss 0.4671 gn 2.773
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 0 {'epoch': 2, 'train_loss': 0.6447972058844955, 'val_sel_macro_f1': 0.3781586291791666, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.0967741935483871, 'skipped_batches_total': 0, 'seconds': 88.9}
+[STAGE46] STEP REL_ONTO 2024 ep 3 step 0 loss 0.4512 gn 5.96
+[STAGE46] STEP REL_ONTO 2024 ep 3 step 100 loss 0.7385 gn 7.089
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 0 {'epoch': 3, 'train_loss': 0.5335819869221229, 'val_sel_macro_f1': 0.41746379289024027, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.21951219512195122, 'skipped_batches_total': 0, 'seconds': 89.6}
+[STAGE46] STEP REL_ONTO 2024 ep 4 step 0 loss 0.4712 gn 4.298
+[STAGE46] STEP REL_ONTO 2024 ep 4 step 100 loss 0.2019 gn 5.338
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 0 {'epoch': 4, 'train_loss': 0.42344398312675563, 'val_sel_macro_f1': 0.4530145375872708, 'val_sel_deny_f1': 0.13333333333333333, 'val_sel_support_f1': 0.19753086419753085, 'skipped_batches_total': 0, 'seconds': 88.8}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed2024_fold0 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.66it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 684.92it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 2024 loss 1.5242
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 0 loss 1.5242 gn 17.666
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 100 loss 0.5151 gn 8.494
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 200 loss 0.7356 gn 7.065
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 1 {'epoch': 1, 'train_loss': 0.8490757762233992, 'val_sel_macro_f1': 0.4975303255941744, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5792349726775956, 'skipped_batches_total': 0, 'seconds': 77.7}
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 0 loss 0.6544 gn 9.612
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 100 loss 0.4142 gn 5.575
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 200 loss 0.6765 gn 6.378
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 1 {'epoch': 2, 'train_loss': 0.6544649425336129, 'val_sel_macro_f1': 0.5537357482718377, 'val_sel_deny_f1': 0.16666666666666666, 'val_sel_support_f1': 0.5957446808510638, 'skipped_batches_total': 0, 'seconds': 77.4}
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 0 loss 0.865 gn 5.64
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 100 loss 0.2561 gn 4.129
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 200 loss 0.2422 gn 4.857
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 1 {'epoch': 3, 'train_loss': 0.5107128603590859, 'val_sel_macro_f1': 0.5926109442484778, 'val_sel_deny_f1': 0.4166666666666667, 'val_sel_support_f1': 0.5255474452554745, 'skipped_batches_total': 0, 'seconds': 77.4}
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 0 loss 0.2853 gn 5.966
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 100 loss 0.5683 gn 9.274
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 200 loss 0.4621 gn 11.39
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 1 {'epoch': 4, 'train_loss': 0.38394981399538436, 'val_sel_macro_f1': 0.5716089522975726, 'val_sel_deny_f1': 0.3673469387755102, 'val_sel_support_f1': 0.4946236559139785, 'skipped_batches_total': 0, 'seconds': 77.2}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed2024_fold1 5.6 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.63it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 744.99it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 2024 loss 1.4778
+[STAGE46] STEP MV_DROP 2024 ep 1 step 0 loss 1.5194 gn 17.199
+[STAGE46] STEP MV_DROP 2024 ep 1 step 100 loss 0.4196 gn 6.881
+[STAGE46] STEP MV_DROP 2024 ep 1 step 200 loss 0.7871 gn 8.053
+[STAGE46] EPOCH MV_DROP seed 2024 fold 1 {'epoch': 1, 'train_loss': 0.8824516585195697, 'val_sel_macro_f1': 0.5329613365615831, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.6011560693641619, 'skipped_batches_total': 0, 'seconds': 109.0}
+[STAGE46] STEP MV_DROP 2024 ep 2 step 0 loss 0.659 gn 11.518
+[STAGE46] STEP MV_DROP 2024 ep 2 step 100 loss 0.3325 gn 3.076
+[STAGE46] STEP MV_DROP 2024 ep 2 step 200 loss 0.8025 gn 7.1
+[STAGE46] EPOCH MV_DROP seed 2024 fold 1 {'epoch': 2, 'train_loss': 0.7072076837077809, 'val_sel_macro_f1': 0.5329686443779721, 'val_sel_deny_f1': 0.11428571428571428, 'val_sel_support_f1': 0.5467625899280576, 'skipped_batches_total': 0, 'seconds': 109.2}
+[STAGE46] STEP MV_DROP 2024 ep 3 step 0 loss 0.9883 gn 7.137
+[STAGE46] STEP MV_DROP 2024 ep 3 step 100 loss 0.2243 gn 4.197
+[STAGE46] STEP MV_DROP 2024 ep 3 step 200 loss 0.3174 gn 4.358
+[STAGE46] EPOCH MV_DROP seed 2024 fold 1 {'epoch': 3, 'train_loss': 0.6016720087775862, 'val_sel_macro_f1': 0.5865730497607342, 'val_sel_deny_f1': 0.3333333333333333, 'val_sel_support_f1': 0.5616438356164384, 'skipped_batches_total': 0, 'seconds': 109.6}
+[STAGE46] STEP MV_DROP 2024 ep 4 step 0 loss 0.4003 gn 4.209
+[STAGE46] STEP MV_DROP 2024 ep 4 step 100 loss 0.8183 gn 7.014
+[STAGE46] STEP MV_DROP 2024 ep 4 step 200 loss 0.551 gn 7.702
+[STAGE46] EPOCH MV_DROP seed 2024 fold 1 {'epoch': 4, 'train_loss': 0.5106486868887132, 'val_sel_macro_f1': 0.6204442948043042, 'val_sel_deny_f1': 0.425531914893617, 'val_sel_support_f1': 0.5789473684210527, 'skipped_batches_total': 0, 'seconds': 109.6}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed2024_fold1 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.72it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 689.00it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 2024 loss 1.4496
+[STAGE46] STEP REL_ONTO 2024 ep 1 step 0 loss 1.4496 gn 15.325
+[STAGE46] STEP REL_ONTO 2024 ep 1 step 100 loss 0.9646 gn 4.144
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 1 {'epoch': 1, 'train_loss': 0.7666537308953499, 'val_sel_macro_f1': 0.28077275916032596, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.3218390804597701, 'skipped_batches_total': 0, 'seconds': 92.4}
+[STAGE46] STEP REL_ONTO 2024 ep 2 step 0 loss 0.8401 gn 3.37
+[STAGE46] STEP REL_ONTO 2024 ep 2 step 100 loss 0.5991 gn 3.322
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 1 {'epoch': 2, 'train_loss': 0.5979329286947277, 'val_sel_macro_f1': 0.4357802294927442, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.26506024096385544, 'skipped_batches_total': 0, 'seconds': 91.7}
+[STAGE46] STEP REL_ONTO 2024 ep 3 step 0 loss 0.4225 gn 3.397
+[STAGE46] STEP REL_ONTO 2024 ep 3 step 100 loss 0.5353 gn 4.792
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 1 {'epoch': 3, 'train_loss': 0.4968983578022386, 'val_sel_macro_f1': 0.4334376715038736, 'val_sel_deny_f1': 0.07692307692307693, 'val_sel_support_f1': 0.24390243902439024, 'skipped_batches_total': 0, 'seconds': 91.7}
+[STAGE46] STEP REL_ONTO 2024 ep 4 step 0 loss 0.3491 gn 5.429
+[STAGE46] STEP REL_ONTO 2024 ep 4 step 100 loss 0.2919 gn 4.813
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 1 {'epoch': 4, 'train_loss': 0.392831984968459, 'val_sel_macro_f1': 0.47976464890013937, 'val_sel_deny_f1': 0.18181818181818182, 'val_sel_support_f1': 0.23255813953488372, 'skipped_batches_total': 0, 'seconds': 93.1}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed2024_fold1 6.7 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.30it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 713.64it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 2024 loss 1.5038
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 0 loss 1.5038 gn 13.587
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 100 loss 1.0666 gn 5.921
+[STAGE46] STEP REPLY_CE 2024 ep 1 step 200 loss 0.5332 gn 4.672
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 2 {'epoch': 1, 'train_loss': 0.8509911602294004, 'val_sel_macro_f1': 0.5061775883058152, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.3655913978494624, 'skipped_batches_total': 0, 'seconds': 91.4}
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 0 loss 0.599 gn 4.926
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 100 loss 0.4164 gn 3.635
+[STAGE46] STEP REPLY_CE 2024 ep 2 step 200 loss 0.9426 gn 7.973
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 2 {'epoch': 2, 'train_loss': 0.6690974680499898, 'val_sel_macro_f1': 0.5552508315392335, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5806451612903226, 'skipped_batches_total': 0, 'seconds': 93.6}
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 0 loss 0.5391 gn 3.854
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 100 loss 0.5909 gn 6.912
+[STAGE46] STEP REPLY_CE 2024 ep 3 step 200 loss 0.7227 gn 7.3
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 2 {'epoch': 3, 'train_loss': 0.5108034509337611, 'val_sel_macro_f1': 0.5817449133014165, 'val_sel_deny_f1': 0.21621621621621623, 'val_sel_support_f1': 0.5671641791044776, 'skipped_batches_total': 0, 'seconds': 91.8}
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 0 loss 0.4156 gn 6.853
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 100 loss 0.5635 gn 10.899
+[STAGE46] STEP REPLY_CE 2024 ep 4 step 200 loss 0.2907 gn 5.138
+[STAGE46] EPOCH REPLY_CE seed 2024 fold 2 {'epoch': 4, 'train_loss': 0.381197039451864, 'val_sel_macro_f1': 0.582497227078751, 'val_sel_deny_f1': 0.2, 'val_sel_support_f1': 0.5714285714285714, 'skipped_batches_total': 0, 'seconds': 93.4}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed2024_fold2 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19, 10.16it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 653.01it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 2024 loss 1.4101
+[STAGE46] STEP MV_DROP 2024 ep 1 step 0 loss 1.4192 gn 13.255
+[STAGE46] STEP MV_DROP 2024 ep 1 step 100 loss 0.9923 gn 3.829
+[STAGE46] STEP MV_DROP 2024 ep 1 step 200 loss 0.6038 gn 3.055
+[STAGE46] EPOCH MV_DROP seed 2024 fold 2 {'epoch': 1, 'train_loss': 0.8612560781615751, 'val_sel_macro_f1': 0.3694980237237828, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.40963855421686746, 'skipped_batches_total': 0, 'seconds': 121.8}
+[STAGE46] STEP MV_DROP 2024 ep 2 step 0 loss 0.6598 gn 4.821
+[STAGE46] STEP MV_DROP 2024 ep 2 step 100 loss 0.4064 gn 2.914
+[STAGE46] STEP MV_DROP 2024 ep 2 step 200 loss 0.9988 gn 8.712
+[STAGE46] EPOCH MV_DROP seed 2024 fold 2 {'epoch': 2, 'train_loss': 0.7077520876019089, 'val_sel_macro_f1': 0.5687760311178969, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5833333333333334, 'skipped_batches_total': 0, 'seconds': 121.4}
+[STAGE46] STEP MV_DROP 2024 ep 3 step 0 loss 0.4732 gn 3.313
+[STAGE46] STEP MV_DROP 2024 ep 3 step 100 loss 0.741 gn 5.725
+[STAGE46] STEP MV_DROP 2024 ep 3 step 200 loss 0.7754 gn 6.911
+[STAGE46] EPOCH MV_DROP seed 2024 fold 2 {'epoch': 3, 'train_loss': 0.5788209112016139, 'val_sel_macro_f1': 0.6093203274293375, 'val_sel_deny_f1': 0.32, 'val_sel_support_f1': 0.5846153846153846, 'skipped_batches_total': 0, 'seconds': 121.0}
+[STAGE46] STEP MV_DROP 2024 ep 4 step 0 loss 0.6685 gn 6.917
+[STAGE46] STEP MV_DROP 2024 ep 4 step 100 loss 0.6273 gn 8.764
+[STAGE46] STEP MV_DROP 2024 ep 4 step 200 loss 0.6214 gn 8.423
+[STAGE46] EPOCH MV_DROP seed 2024 fold 2 {'epoch': 4, 'train_loss': 0.49981255981105344, 'val_sel_macro_f1': 0.6070087736044844, 'val_sel_deny_f1': 0.10526315789473684, 'val_sel_support_f1': 0.6153846153846154, 'skipped_batches_total': 0, 'seconds': 121.4}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed2024_fold2 8.9 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.76it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 753.59it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 2024 loss 1.2695
+[STAGE46] STEP REL_ONTO 2024 ep 1 step 0 loss 1.2695 gn 9.881
+[STAGE46] STEP REL_ONTO 2024 ep 1 step 100 loss 0.9082 gn 5.764
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 2 {'epoch': 1, 'train_loss': 0.7377008695753745, 'val_sel_macro_f1': 0.21052631578947367, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.0, 'skipped_batches_total': 0, 'seconds': 106.6}
+[STAGE46] STEP REL_ONTO 2024 ep 2 step 0 loss 0.2046 gn 2.227
+[STAGE46] STEP REL_ONTO 2024 ep 2 step 100 loss 0.2739 gn 4.817
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 2 {'epoch': 2, 'train_loss': 0.5666626013931215, 'val_sel_macro_f1': 0.43905281357458936, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.44776119402985076, 'skipped_batches_total': 0, 'seconds': 107.3}
+[STAGE46] STEP REL_ONTO 2024 ep 3 step 0 loss 0.3464 gn 2.723
+[STAGE46] STEP REL_ONTO 2024 ep 3 step 100 loss 0.5009 gn 4.765
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 2 {'epoch': 3, 'train_loss': 0.4589814038397117, 'val_sel_macro_f1': 0.5291278644636468, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.45977011494252873, 'skipped_batches_total': 0, 'seconds': 107.0}
+[STAGE46] STEP REL_ONTO 2024 ep 4 step 0 loss 0.135 gn 5.656
+[STAGE46] STEP REL_ONTO 2024 ep 4 step 100 loss 0.1716 gn 6.606
+[STAGE46] EPOCH REL_ONTO seed 2024 fold 2 {'epoch': 4, 'train_loss': 0.3523965704549162, 'val_sel_macro_f1': 0.5411957752714991, 'val_sel_deny_f1': 0.14285714285714285, 'val_sel_support_f1': 0.45454545454545453, 'skipped_batches_total': 0, 'seconds': 109.0}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed2024_fold2 7.7 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.74it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 673.34it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 7 loss 1.1644
+[STAGE46] STEP REPLY_CE 7 ep 1 step 0 loss 1.1644 gn 18.512
+[STAGE46] STEP REPLY_CE 7 ep 1 step 100 loss 0.8257 gn 4.141
+[STAGE46] STEP REPLY_CE 7 ep 1 step 200 loss 1.1147 gn 6.947
+[STAGE46] EPOCH REPLY_CE seed 7 fold 0 {'epoch': 1, 'train_loss': 0.8717680225049816, 'val_sel_macro_f1': 0.5006577331883397, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5, 'skipped_batches_total': 0, 'seconds': 70.0}
+[STAGE46] STEP REPLY_CE 7 ep 2 step 0 loss 0.5862 gn 4.606
+[STAGE46] STEP REPLY_CE 7 ep 2 step 100 loss 0.6961 gn 6.524
+[STAGE46] STEP REPLY_CE 7 ep 2 step 200 loss 0.5289 gn 6.491
+[STAGE46] EPOCH REPLY_CE seed 7 fold 0 {'epoch': 2, 'train_loss': 0.6873493627217657, 'val_sel_macro_f1': 0.5169987944381311, 'val_sel_deny_f1': 0.027777777777777776, 'val_sel_support_f1': 0.5380710659898477, 'skipped_batches_total': 0, 'seconds': 70.0}
+[STAGE46] STEP REPLY_CE 7 ep 3 step 0 loss 0.8515 gn 6.399
+[STAGE46] STEP REPLY_CE 7 ep 3 step 100 loss 0.6923 gn 8.513
+[STAGE46] STEP REPLY_CE 7 ep 3 step 200 loss 0.425 gn 6.112
+[STAGE46] EPOCH REPLY_CE seed 7 fold 0 {'epoch': 3, 'train_loss': 0.5198773591990632, 'val_sel_macro_f1': 0.5035878470124463, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.4972972972972973, 'skipped_batches_total': 0, 'seconds': 70.6}
+[STAGE46] STEP REPLY_CE 7 ep 4 step 0 loss 0.34 gn 7.205
+[STAGE46] STEP REPLY_CE 7 ep 4 step 100 loss 0.2114 gn 6.728
+[STAGE46] STEP REPLY_CE 7 ep 4 step 200 loss 0.3335 gn 10.931
+[STAGE46] EPOCH REPLY_CE seed 7 fold 0 {'epoch': 4, 'train_loss': 0.3723808625973941, 'val_sel_macro_f1': 0.5138524658004973, 'val_sel_deny_f1': 0.0547945205479452, 'val_sel_support_f1': 0.5025125628140703, 'skipped_batches_total': 0, 'seconds': 69.2}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed7_fold0 5.1 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.34it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 716.29it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 7 loss 1.2021
+[STAGE46] STEP MV_DROP 7 ep 1 step 0 loss 1.2229 gn 18.351
+[STAGE46] STEP MV_DROP 7 ep 1 step 100 loss 0.7547 gn 3.288
+[STAGE46] STEP MV_DROP 7 ep 1 step 200 loss 1.0228 gn 5.714
+[STAGE46] EPOCH MV_DROP seed 7 fold 0 {'epoch': 1, 'train_loss': 0.8892531916139207, 'val_sel_macro_f1': 0.5087241323519308, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5507246376811594, 'skipped_batches_total': 0, 'seconds': 110.7}
+[STAGE46] STEP MV_DROP 7 ep 2 step 0 loss 0.8955 gn 6.557
+[STAGE46] STEP MV_DROP 7 ep 2 step 100 loss 0.7863 gn 5.491
+[STAGE46] STEP MV_DROP 7 ep 2 step 200 loss 0.5502 gn 5.549
+[STAGE46] EPOCH MV_DROP seed 7 fold 0 {'epoch': 2, 'train_loss': 0.732659930912193, 'val_sel_macro_f1': 0.5213843235604894, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5492227979274611, 'skipped_batches_total': 0, 'seconds': 110.6}
+[STAGE46] STEP MV_DROP 7 ep 3 step 0 loss 0.9633 gn 8.036
+[STAGE46] STEP MV_DROP 7 ep 3 step 100 loss 0.7974 gn 10.1
+[STAGE46] STEP MV_DROP 7 ep 3 step 200 loss 0.5716 gn 8.271
+[STAGE46] EPOCH MV_DROP seed 7 fold 0 {'epoch': 3, 'train_loss': 0.6013567179873369, 'val_sel_macro_f1': 0.5229648827608075, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5641025641025641, 'skipped_batches_total': 0, 'seconds': 112.0}
+[STAGE46] STEP MV_DROP 7 ep 4 step 0 loss 0.3022 gn 6.864
+[STAGE46] STEP MV_DROP 7 ep 4 step 100 loss 0.3562 gn 9.021
+[STAGE46] STEP MV_DROP 7 ep 4 step 200 loss 0.5431 gn 7.724
+[STAGE46] EPOCH MV_DROP seed 7 fold 0 {'epoch': 4, 'train_loss': 0.488605746432491, 'val_sel_macro_f1': 0.5197659210288372, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5680473372781065, 'skipped_batches_total': 0, 'seconds': 110.9}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed7_fold0 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 10.89it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 680.08it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 7 loss 1.3463
+[STAGE46] STEP REL_ONTO 7 ep 1 step 0 loss 1.3463 gn 12.294
+[STAGE46] STEP REL_ONTO 7 ep 1 step 100 loss 0.4509 gn 5.754
+[STAGE46] EPOCH REL_ONTO seed 7 fold 0 {'epoch': 1, 'train_loss': 0.7854918846455605, 'val_sel_macro_f1': 0.30109375968271673, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.3434343434343434, 'skipped_batches_total': 0, 'seconds': 88.8}
+[STAGE46] STEP REL_ONTO 7 ep 2 step 0 loss 0.9271 gn 5.64
+[STAGE46] STEP REL_ONTO 7 ep 2 step 100 loss 0.4156 gn 3.428
+[STAGE46] EPOCH REL_ONTO seed 7 fold 0 {'epoch': 2, 'train_loss': 0.6247944162915582, 'val_sel_macro_f1': 0.3976906552094522, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.07142857142857142, 'skipped_batches_total': 0, 'seconds': 89.0}
+[STAGE46] STEP REL_ONTO 7 ep 3 step 0 loss 0.3634 gn 2.589
+[STAGE46] STEP REL_ONTO 7 ep 3 step 100 loss 0.6718 gn 8.961
+[STAGE46] EPOCH REL_ONTO seed 7 fold 0 {'epoch': 3, 'train_loss': 0.4967304073760043, 'val_sel_macro_f1': 0.46533923303834807, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.3185840707964602, 'skipped_batches_total': 0, 'seconds': 89.4}
+[STAGE46] STEP REL_ONTO 7 ep 4 step 0 loss 0.2512 gn 6.404
+[STAGE46] STEP REL_ONTO 7 ep 4 step 100 loss 0.4693 gn 4.669
+[STAGE46] EPOCH REL_ONTO seed 7 fold 0 {'epoch': 4, 'train_loss': 0.36976228247437143, 'val_sel_macro_f1': 0.446191651346484, 'val_sel_deny_f1': 0.06451612903225806, 'val_sel_support_f1': 0.16091954022988506, 'skipped_batches_total': 0, 'seconds': 88.7}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed7_fold0 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19,  9.99it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 634.63it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 7 loss 1.1279
+[STAGE46] STEP REPLY_CE 7 ep 1 step 0 loss 1.1279 gn 10.058
+[STAGE46] STEP REPLY_CE 7 ep 1 step 100 loss 0.5604 gn 6.528
+[STAGE46] STEP REPLY_CE 7 ep 1 step 200 loss 0.7181 gn 5.311
+[STAGE46] EPOCH REPLY_CE seed 7 fold 1 {'epoch': 1, 'train_loss': 0.8152874146682628, 'val_sel_macro_f1': 0.5116179746151006, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5859872611464968, 'skipped_batches_total': 0, 'seconds': 77.0}
+[STAGE46] STEP REPLY_CE 7 ep 2 step 0 loss 1.0245 gn 7.04
+[STAGE46] STEP REPLY_CE 7 ep 2 step 100 loss 0.6081 gn 6.131
+[STAGE46] STEP REPLY_CE 7 ep 2 step 200 loss 0.3426 gn 7.902
+[STAGE46] EPOCH REPLY_CE seed 7 fold 1 {'epoch': 2, 'train_loss': 0.6471972113502198, 'val_sel_macro_f1': 0.5657234117903455, 'val_sel_deny_f1': 0.2916666666666667, 'val_sel_support_f1': 0.5166666666666667, 'skipped_batches_total': 0, 'seconds': 76.7}
+[STAGE46] STEP REPLY_CE 7 ep 3 step 0 loss 0.5408 gn 6.221
+[STAGE46] STEP REPLY_CE 7 ep 3 step 100 loss 0.9044 gn 13.248
+[STAGE46] STEP REPLY_CE 7 ep 3 step 200 loss 0.458 gn 7.654
+[STAGE46] EPOCH REPLY_CE seed 7 fold 1 {'epoch': 3, 'train_loss': 0.516805596217729, 'val_sel_macro_f1': 0.6009516523867808, 'val_sel_deny_f1': 0.27906976744186046, 'val_sel_support_f1': 0.6133333333333333, 'skipped_batches_total': 0, 'seconds': 77.3}
+[STAGE46] STEP REPLY_CE 7 ep 4 step 0 loss 0.5555 gn 5.152
+[STAGE46] STEP REPLY_CE 7 ep 4 step 100 loss 0.1342 gn 3.42
+[STAGE46] STEP REPLY_CE 7 ep 4 step 200 loss 0.5312 gn 8.399
+[STAGE46] EPOCH REPLY_CE seed 7 fold 1 {'epoch': 4, 'train_loss': 0.3942078429359745, 'val_sel_macro_f1': 0.6001168663625956, 'val_sel_deny_f1': 0.3137254901960784, 'val_sel_support_f1': 0.5584415584415584, 'skipped_batches_total': 0, 'seconds': 77.6}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed7_fold1 5.6 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.67it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 685.62it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 7 loss 1.1562
+[STAGE46] STEP MV_DROP 7 ep 1 step 0 loss 1.1336 gn 9.257
+[STAGE46] STEP MV_DROP 7 ep 1 step 100 loss 0.5281 gn 4.916
+[STAGE46] STEP MV_DROP 7 ep 1 step 200 loss 0.8266 gn 5.048
+[STAGE46] EPOCH MV_DROP seed 7 fold 1 {'epoch': 1, 'train_loss': 0.84864969789118, 'val_sel_macro_f1': 0.48570882980612684, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.6257668711656442, 'skipped_batches_total': 0, 'seconds': 108.8}
+[STAGE46] STEP MV_DROP 7 ep 2 step 0 loss 1.0005 gn 6.96
+[STAGE46] STEP MV_DROP 7 ep 2 step 100 loss 0.8362 gn 5.009
+[STAGE46] STEP MV_DROP 7 ep 2 step 200 loss 0.2463 gn 6.409
+[STAGE46] EPOCH MV_DROP seed 7 fold 1 {'epoch': 2, 'train_loss': 0.6919962352744623, 'val_sel_macro_f1': 0.5142872973657548, 'val_sel_deny_f1': 0.25, 'val_sel_support_f1': 0.5238095238095238, 'skipped_batches_total': 0, 'seconds': 109.6}
+[STAGE46] STEP MV_DROP 7 ep 3 step 0 loss 0.6179 gn 6.612
+[STAGE46] STEP MV_DROP 7 ep 3 step 100 loss 1.1657 gn 13.853
+[STAGE46] STEP MV_DROP 7 ep 3 step 200 loss 0.4853 gn 7.479
+[STAGE46] EPOCH MV_DROP seed 7 fold 1 {'epoch': 3, 'train_loss': 0.5865301596729652, 'val_sel_macro_f1': 0.5776720639035868, 'val_sel_deny_f1': 0.24390243902439024, 'val_sel_support_f1': 0.5771812080536913, 'skipped_batches_total': 0, 'seconds': 109.4}
+[STAGE46] STEP MV_DROP 7 ep 4 step 0 loss 0.4625 gn 3.911
+[STAGE46] STEP MV_DROP 7 ep 4 step 100 loss 0.2327 gn 3.883
+[STAGE46] STEP MV_DROP 7 ep 4 step 200 loss 0.6334 gn 6.919
+[STAGE46] EPOCH MV_DROP seed 7 fold 1 {'epoch': 4, 'train_loss': 0.48638789067809707, 'val_sel_macro_f1': 0.604689856405082, 'val_sel_deny_f1': 0.35555555555555557, 'val_sel_support_f1': 0.5850340136054422, 'skipped_batches_total': 0, 'seconds': 110.2}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed7_fold1 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19,  9.93it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 629.72it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 7 loss 1.2149
+[STAGE46] STEP REL_ONTO 7 ep 1 step 0 loss 1.2149 gn 14.329
+[STAGE46] STEP REL_ONTO 7 ep 1 step 100 loss 0.4852 gn 3.879
+[STAGE46] EPOCH REL_ONTO seed 7 fold 1 {'epoch': 1, 'train_loss': 0.7619430417897272, 'val_sel_macro_f1': 0.2051851851851852, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.0, 'skipped_batches_total': 0, 'seconds': 91.7}
+[STAGE46] STEP REL_ONTO 7 ep 2 step 0 loss 0.3871 gn 2.422
+[STAGE46] STEP REL_ONTO 7 ep 2 step 100 loss 0.1725 gn 4.172
+[STAGE46] EPOCH REL_ONTO seed 7 fold 1 {'epoch': 2, 'train_loss': 0.5958381545185392, 'val_sel_macro_f1': 0.3592967967967968, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.0, 'skipped_batches_total': 0, 'seconds': 92.0}
+[STAGE46] STEP REL_ONTO 7 ep 3 step 0 loss 0.5154 gn 4.048
+[STAGE46] STEP REL_ONTO 7 ep 3 step 100 loss 0.6953 gn 6.084
+[STAGE46] EPOCH REL_ONTO seed 7 fold 1 {'epoch': 3, 'train_loss': 0.4883467349849763, 'val_sel_macro_f1': 0.5182132178281176, 'val_sel_deny_f1': 0.25806451612903225, 'val_sel_support_f1': 0.2891566265060241, 'skipped_batches_total': 0, 'seconds': 92.1}
+[STAGE46] STEP REL_ONTO 7 ep 4 step 0 loss 0.3485 gn 5.444
+[STAGE46] STEP REL_ONTO 7 ep 4 step 100 loss 0.4105 gn 8.467
+[STAGE46] EPOCH REL_ONTO seed 7 fold 1 {'epoch': 4, 'train_loss': 0.3771970538127292, 'val_sel_macro_f1': 0.5066851857386541, 'val_sel_deny_f1': 0.3157894736842105, 'val_sel_support_f1': 0.19753086419753085, 'skipped_batches_total': 0, 'seconds': 91.9}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed7_fold1 6.7 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19, 10.01it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 643.58it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 7 loss 1.1965
+[STAGE46] STEP REPLY_CE 7 ep 1 step 0 loss 1.1965 gn 14.436
+[STAGE46] STEP REPLY_CE 7 ep 1 step 100 loss 0.7966 gn 3.138
+[STAGE46] STEP REPLY_CE 7 ep 1 step 200 loss 0.5771 gn 8.798
+[STAGE46] EPOCH REPLY_CE seed 7 fold 2 {'epoch': 1, 'train_loss': 0.8406008852438794, 'val_sel_macro_f1': 0.5375668062509968, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5528455284552846, 'skipped_batches_total': 0, 'seconds': 93.1}
+[STAGE46] STEP REPLY_CE 7 ep 2 step 0 loss 0.7186 gn 5.332
+[STAGE46] STEP REPLY_CE 7 ep 2 step 100 loss 0.647 gn 3.544
+[STAGE46] STEP REPLY_CE 7 ep 2 step 200 loss 0.942 gn 8.355
+[STAGE46] EPOCH REPLY_CE seed 7 fold 2 {'epoch': 2, 'train_loss': 0.6847000033767136, 'val_sel_macro_f1': 0.5309168328155669, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5538461538461539, 'skipped_batches_total': 0, 'seconds': 91.6}
+[STAGE46] STEP REPLY_CE 7 ep 3 step 0 loss 0.7051 gn 6.889
+[STAGE46] STEP REPLY_CE 7 ep 3 step 100 loss 0.2867 gn 3.833
+[STAGE46] STEP REPLY_CE 7 ep 3 step 200 loss 0.365 gn 7.855
+[STAGE46] EPOCH REPLY_CE seed 7 fold 2 {'epoch': 3, 'train_loss': 0.540630368101928, 'val_sel_macro_f1': 0.5449985580686358, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5862068965517241, 'skipped_batches_total': 0, 'seconds': 92.9}
+[STAGE46] STEP REPLY_CE 7 ep 4 step 0 loss 0.7248 gn 9.273
+[STAGE46] STEP REPLY_CE 7 ep 4 step 100 loss 0.5662 gn 8.214
+[STAGE46] STEP REPLY_CE 7 ep 4 step 200 loss 0.432 gn 5.823
+[STAGE46] EPOCH REPLY_CE seed 7 fold 2 {'epoch': 4, 'train_loss': 0.3894912096223346, 'val_sel_macro_f1': 0.5765226703881802, 'val_sel_deny_f1': 0.15384615384615385, 'val_sel_support_f1': 0.592, 'skipped_batches_total': 0, 'seconds': 91.1}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed7_fold2 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:20,  9.60it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 610.42it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 7 loss 1.1987
+[STAGE46] STEP MV_DROP 7 ep 1 step 0 loss 1.1523 gn 14.648
+[STAGE46] STEP MV_DROP 7 ep 1 step 100 loss 0.8183 gn 2.67
+[STAGE46] STEP MV_DROP 7 ep 1 step 200 loss 0.4985 gn 8.676
+[STAGE46] EPOCH MV_DROP seed 7 fold 2 {'epoch': 1, 'train_loss': 0.8510101963248518, 'val_sel_macro_f1': 0.5162612552819629, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.543859649122807, 'skipped_batches_total': 0, 'seconds': 121.1}
+[STAGE46] STEP MV_DROP 7 ep 2 step 0 loss 0.7592 gn 6.533
+[STAGE46] STEP MV_DROP 7 ep 2 step 100 loss 0.6571 gn 3.355
+[STAGE46] STEP MV_DROP 7 ep 2 step 200 loss 0.883 gn 8.053
+[STAGE46] EPOCH MV_DROP seed 7 fold 2 {'epoch': 2, 'train_loss': 0.7201918238015087, 'val_sel_macro_f1': 0.5179777272800529, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5736434108527132, 'skipped_batches_total': 0, 'seconds': 120.2}
+[STAGE46] STEP MV_DROP 7 ep 3 step 0 loss 0.7094 gn 6.482
+[STAGE46] STEP MV_DROP 7 ep 3 step 100 loss 0.4216 gn 4.212
+[STAGE46] STEP MV_DROP 7 ep 3 step 200 loss 0.3987 gn 6.847
+[STAGE46] EPOCH MV_DROP seed 7 fold 2 {'epoch': 3, 'train_loss': 0.6068340100485969, 'val_sel_macro_f1': 0.5136202690404632, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5185185185185185, 'skipped_batches_total': 0, 'seconds': 121.1}
+[STAGE46] STEP MV_DROP 7 ep 4 step 0 loss 1.0906 gn 12.758
+[STAGE46] STEP MV_DROP 7 ep 4 step 100 loss 0.4521 gn 6.55
+[STAGE46] STEP MV_DROP 7 ep 4 step 200 loss 0.618 gn 9.207
+[STAGE46] EPOCH MV_DROP seed 7 fold 2 {'epoch': 4, 'train_loss': 0.4972174583623807, 'val_sel_macro_f1': 0.548191823899371, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.55, 'skipped_batches_total': 0, 'seconds': 120.7}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed7_fold2 8.9 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:16, 11.85it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 759.77it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 7 loss 1.2904
+[STAGE46] STEP REL_ONTO 7 ep 1 step 0 loss 1.2904 gn 10.187
+[STAGE46] STEP REL_ONTO 7 ep 1 step 100 loss 0.8716 gn 5.149
+[STAGE46] EPOCH REL_ONTO seed 7 fold 2 {'epoch': 1, 'train_loss': 0.7287067539333679, 'val_sel_macro_f1': 0.3228685486170516, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.45714285714285713, 'skipped_batches_total': 0, 'seconds': 107.7}
+[STAGE46] STEP REL_ONTO 7 ep 2 step 0 loss 0.4781 gn 4.349
+[STAGE46] STEP REL_ONTO 7 ep 2 step 100 loss 0.785 gn 5.769
+[STAGE46] EPOCH REL_ONTO seed 7 fold 2 {'epoch': 2, 'train_loss': 0.5666388841876712, 'val_sel_macro_f1': 0.494954023196701, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.31746031746031744, 'skipped_batches_total': 0, 'seconds': 108.0}
+[STAGE46] STEP REL_ONTO 7 ep 3 step 0 loss 0.3079 gn 3.171
+[STAGE46] STEP REL_ONTO 7 ep 3 step 100 loss 0.3769 gn 3.484
+[STAGE46] EPOCH REL_ONTO seed 7 fold 2 {'epoch': 3, 'train_loss': 0.4558437092162167, 'val_sel_macro_f1': 0.5008720258720258, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.4444444444444444, 'skipped_batches_total': 0, 'seconds': 106.6}
+[STAGE46] STEP REL_ONTO 7 ep 4 step 0 loss 0.2352 gn 3.186
+[STAGE46] STEP REL_ONTO 7 ep 4 step 100 loss 0.4495 gn 5.915
+[STAGE46] EPOCH REL_ONTO seed 7 fold 2 {'epoch': 4, 'train_loss': 0.3420551173736394, 'val_sel_macro_f1': 0.5165012718623296, 'val_sel_deny_f1': 0.08333333333333333, 'val_sel_support_f1': 0.43902439024390244, 'skipped_batches_total': 0, 'seconds': 109.2}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed7_fold2 7.7 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.36it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 727.24it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 3407 loss 1.4167
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 0 loss 1.4167 gn 15.125
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 100 loss 0.5564 gn 5.131
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 200 loss 0.2804 gn 4.221
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 0 {'epoch': 1, 'train_loss': 0.893927746636856, 'val_sel_macro_f1': 0.5428780008340375, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.6024096385542169, 'skipped_batches_total': 0, 'seconds': 69.5}
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 0 loss 1.0992 gn 7.366
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 100 loss 0.727 gn 5.318
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 200 loss 0.7316 gn 5.165
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 0 {'epoch': 2, 'train_loss': 0.7219147493585872, 'val_sel_macro_f1': 0.5397547049865785, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5730337078651685, 'skipped_batches_total': 0, 'seconds': 70.5}
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 0 loss 0.3467 gn 3.435
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 100 loss 0.3484 gn 6.23
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 200 loss 0.704 gn 7.885
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 0 {'epoch': 3, 'train_loss': 0.5766976224483499, 'val_sel_macro_f1': 0.5443562578892978, 'val_sel_deny_f1': 0.06666666666666667, 'val_sel_support_f1': 0.5625, 'skipped_batches_total': 0, 'seconds': 70.1}
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 0 loss 0.8667 gn 6.815
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 100 loss 0.5447 gn 10.448
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 200 loss 0.7673 gn 10.147
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 0 {'epoch': 4, 'train_loss': 0.4466351453880757, 'val_sel_macro_f1': 0.5325590644220918, 'val_sel_deny_f1': 0.08333333333333333, 'val_sel_support_f1': 0.524390243902439, 'skipped_batches_total': 0, 'seconds': 70.5}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed3407_fold0 5.1 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.66it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 684.86it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 3407 loss 1.4973
+[STAGE46] STEP MV_DROP 3407 ep 1 step 0 loss 1.4842 gn 14.033
+[STAGE46] STEP MV_DROP 3407 ep 1 step 100 loss 0.5783 gn 6.802
+[STAGE46] STEP MV_DROP 3407 ep 1 step 200 loss 0.4864 gn 4.779
+[STAGE46] EPOCH MV_DROP seed 3407 fold 0 {'epoch': 1, 'train_loss': 0.9081956266205092, 'val_sel_macro_f1': 0.4741148556490111, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5660377358490566, 'skipped_batches_total': 0, 'seconds': 110.9}
+[STAGE46] STEP MV_DROP 3407 ep 2 step 0 loss 0.9913 gn 4.578
+[STAGE46] STEP MV_DROP 3407 ep 2 step 100 loss 0.764 gn 7.071
+[STAGE46] STEP MV_DROP 3407 ep 2 step 200 loss 0.7065 gn 4.871
+[STAGE46] EPOCH MV_DROP seed 3407 fold 0 {'epoch': 2, 'train_loss': 0.743082160535066, 'val_sel_macro_f1': 0.5027334196518487, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5974025974025974, 'skipped_batches_total': 0, 'seconds': 110.6}
+[STAGE46] STEP MV_DROP 3407 ep 3 step 0 loss 0.4096 gn 3.171
+[STAGE46] STEP MV_DROP 3407 ep 3 step 100 loss 0.5134 gn 7.823
+[STAGE46] STEP MV_DROP 3407 ep 3 step 200 loss 0.7781 gn 6.783
+[STAGE46] EPOCH MV_DROP seed 3407 fold 0 {'epoch': 3, 'train_loss': 0.6211633493646908, 'val_sel_macro_f1': 0.6053522558448667, 'val_sel_deny_f1': 0.25396825396825395, 'val_sel_support_f1': 0.6, 'skipped_batches_total': 0, 'seconds': 110.6}
+[STAGE46] STEP MV_DROP 3407 ep 4 step 0 loss 0.9633 gn 6.506
+[STAGE46] STEP MV_DROP 3407 ep 4 step 100 loss 0.6656 gn 5.421
+[STAGE46] STEP MV_DROP 3407 ep 4 step 200 loss 0.8444 gn 7.247
+[STAGE46] EPOCH MV_DROP seed 3407 fold 0 {'epoch': 4, 'train_loss': 0.53484398284972, 'val_sel_macro_f1': 0.6123781311898143, 'val_sel_deny_f1': 0.2898550724637681, 'val_sel_support_f1': 0.6012269938650306, 'skipped_batches_total': 0, 'seconds': 111.6}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed3407_fold0 8.3 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:14, 13.58it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 849.47it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 3407 loss 1.1885
+[STAGE46] STEP REL_ONTO 3407 ep 1 step 0 loss 1.1885 gn 19.471
+[STAGE46] STEP REL_ONTO 3407 ep 1 step 100 loss 0.8563 gn 4.376
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 0 {'epoch': 1, 'train_loss': 0.7948518431057101, 'val_sel_macro_f1': 0.2531550169942367, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.0, 'skipped_batches_total': 0, 'seconds': 88.1}
+[STAGE46] STEP REL_ONTO 3407 ep 2 step 0 loss 0.989 gn 6.299
+[STAGE46] STEP REL_ONTO 3407 ep 2 step 100 loss 0.4696 gn 4.327
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 0 {'epoch': 2, 'train_loss': 0.6353103866719682, 'val_sel_macro_f1': 0.39479514609852245, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.07017543859649122, 'skipped_batches_total': 0, 'seconds': 87.4}
+[STAGE46] STEP REL_ONTO 3407 ep 3 step 0 loss 0.8475 gn 6.387
+[STAGE46] STEP REL_ONTO 3407 ep 3 step 100 loss 0.6558 gn 6.152
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 0 {'epoch': 3, 'train_loss': 0.5138658700186921, 'val_sel_macro_f1': 0.48922672672672673, 'val_sel_deny_f1': 0.13333333333333333, 'val_sel_support_f1': 0.25, 'skipped_batches_total': 0, 'seconds': 88.3}
+[STAGE46] STEP REL_ONTO 3407 ep 4 step 0 loss 0.3277 gn 3.134
+[STAGE46] STEP REL_ONTO 3407 ep 4 step 100 loss 0.355 gn 5.887
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 0 {'epoch': 4, 'train_loss': 0.3981521018254368, 'val_sel_macro_f1': 0.5323681052011244, 'val_sel_deny_f1': 0.3076923076923077, 'val_sel_support_f1': 0.3, 'skipped_batches_total': 0, 'seconds': 89.1}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed3407_fold0 6.4 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:18, 10.65it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 665.75it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 3407 loss 1.304
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 0 loss 1.304 gn 14.031
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 100 loss 0.9241 gn 5.272
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 200 loss 0.642 gn 6.956
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 1 {'epoch': 1, 'train_loss': 0.8270911433270588, 'val_sel_macro_f1': 0.5342201387049039, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5921787709497207, 'skipped_batches_total': 0, 'seconds': 77.6}
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 0 loss 0.6718 gn 7.952
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 100 loss 0.7538 gn 6.692
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 200 loss 0.8829 gn 6.498
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 1 {'epoch': 2, 'train_loss': 0.6591048363038308, 'val_sel_macro_f1': 0.5779678118884491, 'val_sel_deny_f1': 0.2127659574468085, 'val_sel_support_f1': 0.5396825396825397, 'skipped_batches_total': 0, 'seconds': 76.3}
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 0 loss 0.887 gn 6.177
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 100 loss 0.6311 gn 7.311
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 200 loss 0.494 gn 6.923
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 1 {'epoch': 3, 'train_loss': 0.5294137251549873, 'val_sel_macro_f1': 0.5793876613038604, 'val_sel_deny_f1': 0.23809523809523808, 'val_sel_support_f1': 0.5838509316770186, 'skipped_batches_total': 0, 'seconds': 76.5}
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 0 loss 0.3395 gn 5.59
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 100 loss 0.2358 gn 8.051
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 200 loss 0.3427 gn 7.879
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 1 {'epoch': 4, 'train_loss': 0.41438089246335236, 'val_sel_macro_f1': 0.597421059925773, 'val_sel_deny_f1': 0.4, 'val_sel_support_f1': 0.5135135135135135, 'skipped_batches_total': 0, 'seconds': 76.4}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed3407_fold1 5.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:19, 10.18it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 645.67it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 3407 loss 1.3093
+[STAGE46] STEP MV_DROP 3407 ep 1 step 0 loss 1.2941 gn 13.409
+[STAGE46] STEP MV_DROP 3407 ep 1 step 100 loss 0.7684 gn 4.901
+[STAGE46] STEP MV_DROP 3407 ep 1 step 200 loss 0.7481 gn 6.739
+[STAGE46] EPOCH MV_DROP seed 3407 fold 1 {'epoch': 1, 'train_loss': 0.8589171531119785, 'val_sel_macro_f1': 0.5408265962371458, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.625, 'skipped_batches_total': 0, 'seconds': 109.4}
+[STAGE46] STEP MV_DROP 3407 ep 2 step 0 loss 0.6781 gn 7.096
+[STAGE46] STEP MV_DROP 3407 ep 2 step 100 loss 0.7485 gn 5.229
+[STAGE46] STEP MV_DROP 3407 ep 2 step 200 loss 0.8606 gn 5.703
+[STAGE46] EPOCH MV_DROP seed 3407 fold 1 {'epoch': 2, 'train_loss': 0.7052203811309188, 'val_sel_macro_f1': 0.5604551021471753, 'val_sel_deny_f1': 0.15384615384615385, 'val_sel_support_f1': 0.5365853658536586, 'skipped_batches_total': 0, 'seconds': 107.9}
+[STAGE46] STEP MV_DROP 3407 ep 3 step 0 loss 0.8181 gn 5.104
+[STAGE46] STEP MV_DROP 3407 ep 3 step 100 loss 0.6606 gn 7.121
+[STAGE46] STEP MV_DROP 3407 ep 3 step 200 loss 0.6238 gn 7.142
+[STAGE46] EPOCH MV_DROP seed 3407 fold 1 {'epoch': 3, 'train_loss': 0.5974955070709836, 'val_sel_macro_f1': 0.5913221889909563, 'val_sel_deny_f1': 0.25, 'val_sel_support_f1': 0.5695364238410596, 'skipped_batches_total': 0, 'seconds': 109.1}
+[STAGE46] STEP MV_DROP 3407 ep 4 step 0 loss 0.3934 gn 5.644
+[STAGE46] STEP MV_DROP 3407 ep 4 step 100 loss 0.3016 gn 5.658
+[STAGE46] STEP MV_DROP 3407 ep 4 step 200 loss 0.6284 gn 6.629
+[STAGE46] EPOCH MV_DROP seed 3407 fold 1 {'epoch': 4, 'train_loss': 0.5017082007682842, 'val_sel_macro_f1': 0.6097243931492952, 'val_sel_deny_f1': 0.36363636363636365, 'val_sel_support_f1': 0.5655172413793104, 'skipped_batches_total': 0, 'seconds': 109.1}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed3407_fold1 8.2 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:20,  9.41it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 597.58it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 3407 loss 1.4256
+[STAGE46] STEP REL_ONTO 3407 ep 1 step 0 loss 1.4256 gn 19.075
+[STAGE46] STEP REL_ONTO 3407 ep 1 step 100 loss 0.8931 gn 5.209
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 1 {'epoch': 1, 'train_loss': 0.7651168153585632, 'val_sel_macro_f1': 0.42071559613399445, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.14285714285714285, 'skipped_batches_total': 0, 'seconds': 89.6}
+[STAGE46] STEP REL_ONTO 3407 ep 2 step 0 loss 1.3414 gn 9.224
+[STAGE46] STEP REL_ONTO 3407 ep 2 step 100 loss 0.7497 gn 3.822
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 1 {'epoch': 2, 'train_loss': 0.587914258648789, 'val_sel_macro_f1': 0.4519746297449141, 'val_sel_deny_f1': 0.07407407407407407, 'val_sel_support_f1': 0.3, 'skipped_batches_total': 0, 'seconds': 93.0}
+[STAGE46] STEP REL_ONTO 3407 ep 3 step 0 loss 0.216 gn 2.975
+[STAGE46] STEP REL_ONTO 3407 ep 3 step 100 loss 0.2881 gn 5.91
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 1 {'epoch': 3, 'train_loss': 0.47376131054645026, 'val_sel_macro_f1': 0.4503741461779297, 'val_sel_deny_f1': 0.13793103448275862, 'val_sel_support_f1': 0.07692307692307693, 'skipped_batches_total': 0, 'seconds': 90.5}
+[STAGE46] STEP REL_ONTO 3407 ep 4 step 0 loss 0.3117 gn 4.068
+[STAGE46] STEP REL_ONTO 3407 ep 4 step 100 loss 0.2501 gn 6.301
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 1 {'epoch': 4, 'train_loss': 0.3729348622995322, 'val_sel_macro_f1': 0.5158762466805744, 'val_sel_deny_f1': 0.35, 'val_sel_support_f1': 0.15151515151515152, 'skipped_batches_total': 0, 'seconds': 91.1}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed3407_fold1 6.6 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:14, 13.04it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 833.52it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REPLY_CE 3407 loss 1.2893
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 0 loss 1.2893 gn 13.559
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 100 loss 1.1788 gn 7.931
+[STAGE46] STEP REPLY_CE 3407 ep 1 step 200 loss 0.8619 gn 7.994
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 2 {'epoch': 1, 'train_loss': 0.8413580057245714, 'val_sel_macro_f1': 0.4942054987150269, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.2926829268292683, 'skipped_batches_total': 0, 'seconds': 92.8}
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 0 loss 0.7325 gn 4.367
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 100 loss 0.7162 gn 6.229
+[STAGE46] STEP REPLY_CE 3407 ep 2 step 200 loss 0.817 gn 5.174
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 2 {'epoch': 2, 'train_loss': 0.6611599549651146, 'val_sel_macro_f1': 0.5234994848250403, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5046728971962616, 'skipped_batches_total': 0, 'seconds': 92.1}
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 0 loss 0.8124 gn 7.573
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 100 loss 0.6247 gn 6.356
+[STAGE46] STEP REPLY_CE 3407 ep 3 step 200 loss 0.7471 gn 11.494
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 2 {'epoch': 3, 'train_loss': 0.5057815783484666, 'val_sel_macro_f1': 0.5745386564477061, 'val_sel_deny_f1': 0.09523809523809523, 'val_sel_support_f1': 0.5950413223140496, 'skipped_batches_total': 0, 'seconds': 93.4}
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 0 loss 0.3436 gn 4.275
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 100 loss 0.7896 gn 9.01
+[STAGE46] STEP REPLY_CE 3407 ep 4 step 200 loss 0.2374 gn 5.842
+[STAGE46] EPOCH REPLY_CE seed 3407 fold 2 {'epoch': 4, 'train_loss': 0.38177288216711197, 'val_sel_macro_f1': 0.5903682170542636, 'val_sel_deny_f1': 0.2222222222222222, 'val_sel_support_f1': 0.5581395348837209, 'skipped_batches_total': 0, 'seconds': 92.3}
+[STAGE46] RUN_DONE gpu0 REPLY_CE_seed3407_fold2 6.5 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:14, 13.06it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 834.20it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS MV_DROP 3407 loss 1.239
+[STAGE46] STEP MV_DROP 3407 ep 1 step 0 loss 1.2013 gn 13.826
+[STAGE46] STEP MV_DROP 3407 ep 1 step 100 loss 1.0999 gn 5.224
+[STAGE46] STEP MV_DROP 3407 ep 1 step 200 loss 0.9944 gn 7.815
+[STAGE46] EPOCH MV_DROP seed 3407 fold 2 {'epoch': 1, 'train_loss': 0.8583540169315206, 'val_sel_macro_f1': 0.47544224886893616, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.2857142857142857, 'skipped_batches_total': 0, 'seconds': 121.8}
+[STAGE46] STEP MV_DROP 3407 ep 2 step 0 loss 0.6978 gn 3.733
+[STAGE46] STEP MV_DROP 3407 ep 2 step 100 loss 0.924 gn 5.145
+[STAGE46] STEP MV_DROP 3407 ep 2 step 200 loss 0.8352 gn 5.094
+[STAGE46] EPOCH MV_DROP seed 3407 fold 2 {'epoch': 2, 'train_loss': 0.7058597782419788, 'val_sel_macro_f1': 0.5268587194780038, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5192307692307693, 'skipped_batches_total': 0, 'seconds': 120.4}
+[STAGE46] STEP MV_DROP 3407 ep 3 step 0 loss 0.7345 gn 3.688
+[STAGE46] STEP MV_DROP 3407 ep 3 step 100 loss 0.5483 gn 5.321
+[STAGE46] STEP MV_DROP 3407 ep 3 step 200 loss 0.6087 gn 4.736
+[STAGE46] EPOCH MV_DROP seed 3407 fold 2 {'epoch': 3, 'train_loss': 0.584165770077595, 'val_sel_macro_f1': 0.5640017022048622, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.5535714285714286, 'skipped_batches_total': 0, 'seconds': 119.3}
+[STAGE46] STEP MV_DROP 3407 ep 4 step 0 loss 0.4148 gn 3.897
+[STAGE46] STEP MV_DROP 3407 ep 4 step 100 loss 0.6413 gn 10.123
+[STAGE46] STEP MV_DROP 3407 ep 4 step 200 loss 0.2664 gn 4.745
+[STAGE46] EPOCH MV_DROP seed 3407 fold 2 {'epoch': 4, 'train_loss': 0.49433747803171474, 'val_sel_macro_f1': 0.6004445256363415, 'val_sel_deny_f1': 0.10526315789473684, 'val_sel_support_f1': 0.5614035087719298, 'skipped_batches_total': 0, 'seconds': 121.7}
+[STAGE46] RUN_DONE gpu0 MV_DROP_seed3407_fold2 8.9 min
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/198 [00:00<00:17, 11.08it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 710.32it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+mask_predictions.dense.weight           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | 
+lm_predictions.lm_head.bias             | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED |  | 
+mask_predictions.classifier.bias        | UNEXPECTED |  | 
+mask_predictions.classifier.weight      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED |  | 
+mask_predictions.dense.bias             | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[STAGE46] BACKBONE_DTYPE before= ['torch.float32'] after= ['torch.float32']
+[STAGE46] PREFLIGHT_PASS REL_ONTO 3407 loss 1.2909
+[STAGE46] STEP REL_ONTO 3407 ep 1 step 0 loss 1.2909 gn 13.931
+[STAGE46] STEP REL_ONTO 3407 ep 1 step 100 loss 0.7593 gn 4.116
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 2 {'epoch': 1, 'train_loss': 0.7220506105629891, 'val_sel_macro_f1': 0.31238547392970184, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.0, 'skipped_batches_total': 0, 'seconds': 107.7}
+[STAGE46] STEP REL_ONTO 3407 ep 2 step 0 loss 0.462 gn 3.302
+[STAGE46] STEP REL_ONTO 3407 ep 2 step 100 loss 0.5633 gn 3.883
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 2 {'epoch': 2, 'train_loss': 0.5625744830295829, 'val_sel_macro_f1': 0.5056902985074627, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.44776119402985076, 'skipped_batches_total': 0, 'seconds': 106.8}
+[STAGE46] STEP REL_ONTO 3407 ep 3 step 0 loss 0.4519 gn 3.472
+[STAGE46] STEP REL_ONTO 3407 ep 3 step 100 loss 0.1644 gn 3.046
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 2 {'epoch': 3, 'train_loss': 0.4448737974708099, 'val_sel_macro_f1': 0.5280510201046871, 'val_sel_deny_f1': 0.0, 'val_sel_support_f1': 0.4444444444444444, 'skipped_batches_total': 0, 'seconds': 106.1}
+[STAGE46] STEP REL_ONTO 3407 ep 4 step 0 loss 0.1901 gn 3.645
+[STAGE46] STEP REL_ONTO 3407 ep 4 step 100 loss 0.2119 gn 8.779
+[STAGE46] EPOCH REL_ONTO seed 3407 fold 2 {'epoch': 4, 'train_loss': 0.33120930728555653, 'val_sel_macro_f1': 0.5279350350618608, 'val_sel_deny_f1': 0.08333333333333333, 'val_sel_support_f1': 0.47058823529411764, 'skipped_batches_total': 0, 'seconds': 106.0}
+[STAGE46] RUN_DONE gpu0 REL_ONTO_seed3407_fold2 7.6 min
+[STAGE46] WORKER_EXIT gpu0
