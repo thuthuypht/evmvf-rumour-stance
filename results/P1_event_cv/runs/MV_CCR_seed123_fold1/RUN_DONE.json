@@ -1,0 +1,7 @@
+{
+  "arm": "MV_CCR",
+  "seed": 123,
+  "fold": 1,
+  "best_val_sel_macro_f1": 0.604218555615027,
+  "best_epoch": 4
+}
