@@ -1,0 +1,7 @@
+{
+  "arm": "REPLY_CE",
+  "seed": 2024,
+  "fold": 2,
+  "best_val_sel_macro_f1": 0.582497227078751,
+  "best_epoch": 4
+}

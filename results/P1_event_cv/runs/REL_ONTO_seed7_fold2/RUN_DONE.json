@@ -1,0 +1,7 @@
+{
+  "arm": "REL_ONTO",
+  "seed": 7,
+  "fold": 2,
+  "best_val_sel_macro_f1": 0.5165012718623296,
+  "best_epoch": 4
+}
