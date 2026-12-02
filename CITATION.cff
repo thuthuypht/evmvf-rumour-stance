@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this bundle, please cite the accompanying manuscript."
+title: "EVMVF: Event-Validated Multi-View and Ontology-Grounded Fusion for Explainable Rumour Stance Classification — reproducibility bundle"
+type: dataset
+authors:
+  - family-names: Pham
+    given-names: Thi Thu Thuy
+    affiliation: Nha Trang University
+  - family-names: Huynh
+    given-names: Minh Duc
+    affiliation: Nha Trang University
+  - family-names: Huynh
+    given-names: Xuan Hiep
+    affiliation: Can Tho University
+keywords: [rumour stance, SDQC, neuro-symbolic AI, OWL 2 RL, conformal prediction, multi-view fusion]
+preferred-citation:
+  type: article
+  title: "Event-Validated Multi-View and Ontology-Grounded Fusion for Explainable Rumour Stance Classification"
+  authors:
+    - family-names: Pham
+      given-names: Thi Thu Thuy
+    - family-names: Huynh
+      given-names: Minh Duc
+    - family-names: Huynh
+      given-names: Xuan Hiep
+  journal: "IEEE Transactions on Computational Social Systems"
+  status: submitted
+  year: 2026

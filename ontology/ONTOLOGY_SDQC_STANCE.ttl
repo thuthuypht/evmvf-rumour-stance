@@ -1,0 +1,21 @@
+@prefix sr: <https://w3id.org/sdqc-stance#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/sdqc-stance> a owl:Ontology ; rdfs:comment "SDQC rumour-stance propagation ontology (OWL 2 RL property chains)." .
+
+sr:Post a owl:Class .  sr:Rumour a owl:Class .
+sr:hasStanceToward a owl:ObjectProperty ; rdfs:domain sr:Post ; rdfs:range sr:Rumour .
+sr:respondsTo a owl:ObjectProperty ; rdfs:domain sr:Post ; rdfs:range sr:Post .
+sr:agreesWith a owl:ObjectProperty ; rdfs:subPropertyOf sr:respondsTo .
+sr:disagreesWith a owl:ObjectProperty ; rdfs:subPropertyOf sr:respondsTo .
+sr:asksEvidenceOf a owl:ObjectProperty ; rdfs:subPropertyOf sr:respondsTo .
+sr:neutralTo a owl:ObjectProperty ; rdfs:subPropertyOf sr:respondsTo .
+sr:supports a owl:ObjectProperty ; rdfs:subPropertyOf sr:hasStanceToward ;
+    owl:propertyChainAxiom ( sr:agreesWith sr:supports ) , ( sr:disagreesWith sr:denies ) .
+sr:denies a owl:ObjectProperty ; rdfs:subPropertyOf sr:hasStanceToward ;
+    owl:propertyChainAxiom ( sr:agreesWith sr:denies ) , ( sr:disagreesWith sr:supports ) .
+sr:queries a owl:ObjectProperty ; rdfs:subPropertyOf sr:hasStanceToward ;
+    owl:propertyChainAxiom ( sr:agreesWith sr:queries ) , ( sr:asksEvidenceOf sr:hasStanceToward ) .
+sr:commentsOn a owl:ObjectProperty ; rdfs:subPropertyOf sr:hasStanceToward ;
+    owl:propertyChainAxiom ( sr:agreesWith sr:commentsOn ) , ( sr:disagreesWith sr:queries ) , ( sr:disagreesWith sr:commentsOn ) , ( sr:neutralTo sr:hasStanceToward ) .
